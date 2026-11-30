@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Resolution on query B</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Resolution on query B</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="100" y="140" width="210" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="205.0" y="180.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">{A}</text>
+<rect x="365" y="140" width="230" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="180.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">{¬A,B}</text>
+<rect x="700" y="310" width="190" height="65" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="795.0" y="350.5" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">{¬B}</text>
+<line x1="205" y1="205" x2="335" y2="310" stroke="#687586" stroke-width="3"/>
+<polygon points="335,310 328.50718322676124,295.75769223934725 319.71046372753455,306.64886876219936" fill="#687586"/>
+<line x1="480" y1="205" x2="390" y2="310" stroke="#687586" stroke-width="3"/>
+<polygon points="390,310 404.42587544494063,303.9259471810776 393.7962830118265,294.81486795269404" fill="#687586"/>
+<rect x="255" y="310" width="220" height="65" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="365.0" y="350.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">{B}</text>
+<line x1="365" y1="375" x2="465" y2="475" stroke="#687586" stroke-width="3"/>
+<polygon points="465,475 460.0502525316941,460.1507575950825 450.1507575950825,470.0502525316941" fill="#687586"/>
+<line x1="795" y1="375" x2="550" y2="475" stroke="#687586" stroke-width="3"/>
+<polygon points="550,475 565.6071459937191,476.19037554189384 560.3165880297465,463.22850853016104" fill="#687586"/>
+<rect x="365" y="475" width="230" height="65" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="480.0" y="515.5" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">∅</text>
+<text x="480" y="580" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">KB ∧ ¬B</text>
+</svg>

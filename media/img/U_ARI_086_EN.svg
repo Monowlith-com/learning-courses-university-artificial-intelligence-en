@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Constrained quadratic optimization problem</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Constrained quadratic optimization problem</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="100" y1="500" x2="880" y2="500" stroke="#687586" stroke-width="3"/>
+<line x1="100" y1="500" x2="100" y2="100" stroke="#687586" stroke-width="3"/>
+<rect x="100" y="100" width="380" height="400" fill="#dceee6" opacity="0.7"/>
+<polyline points="100.0,140.0 109.5,151.89999999999998 119.0,163.60000000000002 128.5,175.09999999999997 138.0,186.40000000000003 147.5,197.5 157.0,208.39999999999998 166.5,219.10000000000002 176.0,229.59999999999997 185.5,239.90000000000003 195.0,250.0 204.5,259.9 214.0,269.6 223.5,279.09999999999997 233.0,288.40000000000003 242.5,297.5 252.0,306.4 261.5,315.1 271.0,323.6 280.5,331.9 290.0,340.0 299.5,347.9 309.0,355.6 318.5,363.1 328.0,370.4 337.5,377.5 347.0,384.4 356.5,391.1 366.0,397.59999999999997 375.5,403.9 385.0,410.0 394.5,415.9 404.0,421.6 413.5,427.1 423.0,432.4 432.5,437.5 442.0,442.4 451.5,447.1 461.0,451.6 470.5,455.9 480.0,460.0 489.49999999999994,463.9 499.0,467.6 508.5,471.1 518.0,474.40000000000003 527.5,477.5 537.0,480.4 546.5,483.1 556.0,485.6 565.5,487.90000000000003 575.0,490.0 584.5,491.9 594.0,493.6 603.5,495.1 613.0,496.4 622.5,497.5 632.0,498.4 641.5,499.1 651.0,499.6 660.5,499.9 670.0,500.0 679.5,499.9 689.0,499.6 698.5,499.1 708.0,498.4 717.5,497.5 727.0,496.4 736.5,495.1 746.0,493.6 755.5,491.9 765.0,490.0 774.5,487.90000000000003 784.0,485.6 793.5,483.1 803.0,480.4 812.5,477.5 822.0,474.40000000000003 831.5,471.1 841.0,467.6 850.5,463.9 860.0,460.0" fill="none" stroke="#23629b" stroke-width="4"/>
+<line x1="480" y1="100" x2="480" y2="500" stroke="#257453" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="480" cy="460" r="19" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480" y="468" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">1</text>
+<circle cx="670" cy="500" r="19" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="670" y="508" font-family="Arial, sans-serif" font-size="23" fill="#b24c39" text-anchor="middle" font-weight="700">0</text>
+<text x="100" y="550" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">0</text>
+<text x="290" y="550" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">2</text>
+<text x="670" y="550" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">3</text>
+<text x="860" y="550" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">4</text>
+<text x="290" y="125" font-family="Arial, sans-serif" font-size="25" fill="#257453" text-anchor="middle" font-weight="700">x ≤ 2</text>
+<text x="690" y="125" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">f(x) = (x−3)²</text>
+<text x="480" y="585" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">x</text>
+</svg>

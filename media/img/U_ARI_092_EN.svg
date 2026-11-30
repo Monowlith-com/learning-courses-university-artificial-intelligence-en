@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Variational bound and KL gap</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Variational bound and KL gap</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="165" y="225" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">ELBO</text>
+<rect x="279.94999999999993" y="175" width="530.0500000000001" height="70" fill="#23629b"/>
+<text x="825" y="220" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="start" font-weight="400">-1.0601</text>
+<text x="165" y="400" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">log p(x)</text>
+<rect x="351.85" y="350" width="458.15" height="70" fill="#257453"/>
+<text x="825" y="395" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="start" font-weight="400">-0.9163</text>
+<line x1="810" y1="135" x2="810" y2="455" stroke="#687586" stroke-width="3"/>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">KL = 0.1438</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Forward computation and backward gradients</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Forward computation and backward gradients</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="30" y="160" width="160" height="74" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="110.0" y="205.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">x = 2</text>
+<line x1="190" y1="197" x2="215" y2="197" stroke="#687586" stroke-width="3"/>
+<polygon points="215,197 201.0,190.0 201.0,204.0" fill="#687586"/>
+<rect x="215" y="160" width="160" height="74" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="295.0" y="205.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">z = 1</text>
+<line x1="375" y1="197" x2="400" y2="197" stroke="#687586" stroke-width="3"/>
+<polygon points="400,197 386.0,190.0 386.0,204.0" fill="#687586"/>
+<rect x="400" y="160" width="160" height="74" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="205.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">h = 1</text>
+<line x1="560" y1="197" x2="585" y2="197" stroke="#687586" stroke-width="3"/>
+<polygon points="585,197 571.0,190.0 571.0,204.0" fill="#687586"/>
+<rect x="585" y="160" width="160" height="74" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="665.0" y="205.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">ŷ = 2</text>
+<line x1="745" y1="197" x2="770" y2="197" stroke="#687586" stroke-width="3"/>
+<polygon points="770,197 756.0,190.0 756.0,204.0" fill="#687586"/>
+<rect x="770" y="160" width="160" height="74" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="850.0" y="205.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">L = 0.5</text>
+<rect x="30" y="340" width="215" height="70" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="137.5" y="383.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">∂L/∂w = −4</text>
+<rect x="260" y="340" width="215" height="70" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="367.5" y="383.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">∂L/∂z = −2</text>
+<rect x="490" y="340" width="215" height="70" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="597.5" y="383.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">∂L/∂h = −2</text>
+<rect x="720" y="340" width="215" height="70" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="827.5" y="383.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">∂L/∂ŷ = −1</text>
+<line x1="260" y1="375" x2="245" y2="375" stroke="#b24c39" stroke-width="3"/>
+<polygon points="245,375 259.0,382.0 259.0,368.0" fill="#b24c39"/>
+<line x1="490" y1="375" x2="475" y2="375" stroke="#b24c39" stroke-width="3"/>
+<polygon points="475,375 489.0,382.0 489.0,368.0" fill="#b24c39"/>
+<line x1="720" y1="375" x2="705" y2="375" stroke="#b24c39" stroke-width="3"/>
+<polygon points="705,375 719.0,382.0 719.0,368.0" fill="#b24c39"/>
+<text x="480" y="125" font-family="Arial, sans-serif" font-size="26" fill="#23629b" text-anchor="middle" font-weight="700">Forward</text>
+<text x="480" y="300" font-family="Arial, sans-serif" font-size="26" fill="#b24c39" text-anchor="middle" font-weight="700">Backward</text>
+<text x="480" y="515" font-family="Arial, sans-serif" font-size="28" fill="#257453" text-anchor="middle" font-weight="700">∂L/∂v = −1   →   w = 0.9, v = 2.1</text>
+</svg>

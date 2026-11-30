@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Perceptron: weight updates and decision boundary</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Perceptron: weight updates and decision boundary</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="180" y1="465" x2="580" y2="465" stroke="#243547" stroke-width="3"/>
+<line x1="180" y1="465" x2="180" y2="105" stroke="#243547" stroke-width="3"/>
+<text x="260" y="495" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<text x="155" y="392" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<text x="340" y="495" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">2</text>
+<text x="155" y="312" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">2</text>
+<text x="420" y="495" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">3</text>
+<text x="155" y="232" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">3</text>
+<text x="500" y="495" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">4</text>
+<text x="155" y="152" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">4</text>
+<line x1="180" y1="465" x2="500" y2="145" stroke="#687586" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="520" y="130" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">x₁ = x₂</text>
+<circle cx="340" cy="385" r="21" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="340" y="393" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">+</text>
+<circle cx="260" cy="305" r="21" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="260" y="313" font-family="Arial, sans-serif" font-size="23" fill="#b24c39" text-anchor="middle" font-weight="700">−</text>
+<circle cx="420" cy="385" r="21" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="420" y="393" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">+</text>
+<circle cx="260" cy="225" r="21" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="260" y="233" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">−</text>
+<text x="580" y="490" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">x₁</text>
+<text x="150" y="105" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">x₂</text>
+<rect x="640" y="155" width="260" height="72" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="770.0" y="199.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">w=(0,0), b=0</text>
+<line x1="770" y1="227" x2="770" y2="267" stroke="#687586" stroke-width="3"/>
+<polygon points="770,267 777.0,253.0 763.0,253.0" fill="#687586"/>
+<rect x="640" y="267" width="260" height="72" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="770.0" y="311.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">w=(2,1), b=1</text>
+<line x1="770" y1="339" x2="770" y2="379" stroke="#687586" stroke-width="3"/>
+<polygon points="770,379 777.0,365.0 763.0,365.0" fill="#687586"/>
+<rect x="640" y="379" width="260" height="72" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="770.0" y="423.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">w=(1,−1), b=0</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="28" fill="#257453" text-anchor="middle" font-weight="700">s = x₁ − x₂</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Kalman update of a one-dimensional position</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Kalman update of a one-dimensional position</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="185" y="198" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Prediction</text>
+<line x1="360" y1="190" x2="850" y2="190" stroke="#687586" stroke-width="2"/>
+<line x1="448.0761184457488" y1="190" x2="631.9238815542512" y2="#23629b" stroke="7" stroke-width="3"/>
+<circle cx="540" cy="190" r="30" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="540" y="198" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">3</text>
+<text x="480" y="240" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">P = 2 m²</text>
+<text x="185" y="308" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Measurement</text>
+<line x1="360" y1="300" x2="850" y2="300" stroke="#687586" stroke-width="2"/>
+<line x1="628.0761184457488" y1="300" x2="811.9238815542512" y2="#23629b" stroke="7" stroke-width="3"/>
+<circle cx="720" cy="300" r="30" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="720" y="308" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">4</text>
+<text x="480" y="350" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">P = 2 m²</text>
+<text x="185" y="418" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Posterior</text>
+<line x1="360" y1="410" x2="850" y2="410" stroke="#687586" stroke-width="2"/>
+<line x1="565.0" y1="410" x2="695.0" y2="#257453" stroke="7" stroke-width="3"/>
+<circle cx="630.0" cy="410" r="30" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="630.0" y="418" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">3.5</text>
+<text x="480" y="460" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">P = 1 m²</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">K = 0.5</text>
+</svg>

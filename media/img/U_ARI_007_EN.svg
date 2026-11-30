@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Weighted edges and path costs</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,3 L0,6 z" fill="#536477"/></marker></defs>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="32" fill="#243547" text-anchor="middle" font-weight="bold">Weighted edges and path costs</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="3"/>
+<line x1="158.3271625252694" y1="296.387496996721" x2="443.89557393095816" y2="179.7468782535523" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<text x="301.11136822811375" y="226.06718762513663" font-family="Arial, sans-serif" font-size="22" fill="#687586" text-anchor="middle" font-weight="bold">5</text>
+<line x1="158.3271625252694" y1="323.612503003279" x2="443.89557393095816" y2="440.25312174644773" stroke="#257453" stroke-width="3" marker-end="url(#arr)"/>
+<text x="301.11136822811375" y="369.9328123748634" font-family="Arial, sans-serif" font-size="22" fill="#257453" text-anchor="middle" font-weight="bold">1</text>
+<line x1="480.0" y1="419.0" x2="480.0" y2="204.0" stroke="#257453" stroke-width="3" marker-end="url(#arr)"/>
+<text x="480.0" y="299.5" font-family="Arial, sans-serif" font-size="22" fill="#257453" text-anchor="middle" font-weight="bold">1</text>
+<line x1="513.3271625252694" y1="178.61250300327904" x2="798.8955739309582" y2="295.25312174644773" stroke="#257453" stroke-width="3" marker-end="url(#arr)"/>
+<text x="656.1113682281139" y="224.93281237486337" font-family="Arial, sans-serif" font-size="22" fill="#257453" text-anchor="middle" font-weight="bold">2</text>
+<line x1="513.3271625252694" y1="441.387496996721" x2="798.8955739309582" y2="324.74687825355227" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<text x="656.1113682281139" y="371.0671876251366" font-family="Arial, sans-serif" font-size="22" fill="#687586" text-anchor="middle" font-weight="bold">9</text>
+<circle cx="125" cy="310" r="35" fill="#fff" stroke="#243547" stroke-width="3"/>
+<text x="125" y="318" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="480" cy="165" r="35" fill="#fff" stroke="#243547" stroke-width="3"/>
+<text x="480" y="173" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="480" cy="455" r="35" fill="#fff" stroke="#243547" stroke-width="3"/>
+<text x="480" y="463" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="835" cy="310" r="35" fill="#fff" stroke="#257453" stroke-width="3"/>
+<text x="835" y="318" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="bold">G</text>
+<text x="480" y="565" font-family="Arial, sans-serif" font-size="26" fill="#257453" text-anchor="middle" font-weight="bold">S → B → A → G = 4</text>
+</svg>

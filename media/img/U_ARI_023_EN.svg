@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Forward chaining to a fixed point</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Forward chaining to a fixed point</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="285" y="120" width="390" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="160.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">{F}</text>
+<line x1="480" y1="185" x2="480" y2="233" stroke="#687586" stroke-width="3"/>
+<polygon points="480,233 487.0,219.0 473.0,219.0" fill="#687586"/>
+<text x="700" y="215" font-family="Arial, sans-serif" font-size="21" fill="#23629b" text-anchor="start" font-weight="400">F → P</text>
+<rect x="285" y="233" width="390" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="273.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">{F,P}</text>
+<line x1="480" y1="298" x2="480" y2="346" stroke="#687586" stroke-width="3"/>
+<polygon points="480,346 487.0,332.0 473.0,332.0" fill="#687586"/>
+<text x="700" y="328" font-family="Arial, sans-serif" font-size="21" fill="#23629b" text-anchor="start" font-weight="400">P → S</text>
+<rect x="285" y="346" width="390" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="386.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">{F,P,S}</text>
+<line x1="480" y1="411" x2="480" y2="459" stroke="#687586" stroke-width="3"/>
+<polygon points="480,459 487.0,445.0 473.0,445.0" fill="#687586"/>
+<text x="700" y="441" font-family="Arial, sans-serif" font-size="21" fill="#23629b" text-anchor="start" font-weight="400">P ∧ S → R</text>
+<rect x="285" y="459" width="390" height="65" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="499.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">{F,P,S,R}</text>
+<text x="480" y="565" font-family="Arial, sans-serif" font-size="25" fill="#257453" text-anchor="middle" font-weight="700">Fixed point</text>
+</svg>

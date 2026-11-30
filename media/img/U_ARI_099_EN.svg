@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Integer and real satisfiability</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Integer and real satisfiability</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="120" cy="300" r="25" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="120" y="308" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700">0</text>
+<circle cx="300" cy="300" r="25" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="300" y="308" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700">1</text>
+<circle cx="480" cy="300" r="25" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="480" y="308" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700">2</text>
+<circle cx="660" cy="300" r="25" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="660" y="308" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">3</text>
+<circle cx="840" cy="300" r="25" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="840" y="308" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">4</text>
+<line x1="120" y1="250" x2="840" y2="250" stroke="#687586" stroke-width="3"/>
+<circle cx="570" cy="250" r="10" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="570" y="258" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<text x="570" y="210" font-family="Arial, sans-serif" font-size="30" fill="#23629b" text-anchor="middle" font-weight="400">x = 2.5</text>
+<text x="480" y="140" font-family="Arial, sans-serif" font-size="34" fill="#243547" text-anchor="middle" font-weight="700">2x = 5</text>
+<text x="480" y="395" font-family="Arial, sans-serif" font-size="32" fill="#b24c39" text-anchor="middle" font-weight="400">ℤ: ∅</text>
+<text x="480" y="475" font-family="Arial, sans-serif" font-size="32" fill="#257453" text-anchor="middle" font-weight="400">2x ≥ 5: {3, 4}</text>
+</svg>

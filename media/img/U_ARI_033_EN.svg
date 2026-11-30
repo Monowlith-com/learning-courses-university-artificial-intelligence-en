@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Forward search and regression</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Forward search and regression</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="480" y="125" font-family="Arial, sans-serif" font-size="26" fill="#23629b" text-anchor="middle" font-weight="700">Forward</text>
+<rect x="70" y="165" width="220" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="180.0" y="210.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">{S}</text>
+<rect x="370" y="165" width="220" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="210.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">{L}</text>
+<rect x="670" y="165" width="220" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="780.0" y="210.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">{L,A}</text>
+<line x1="290" y1="202" x2="370" y2="202" stroke="#23629b" stroke-width="3"/>
+<polygon points="370,202 356.0,195.0 356.0,209.0" fill="#23629b"/>
+<line x1="590" y1="202" x2="670" y2="202" stroke="#23629b" stroke-width="3"/>
+<polygon points="670,202 656.0,195.0 656.0,209.0" fill="#23629b"/>
+<text x="480" y="335" font-family="Arial, sans-serif" font-size="26" fill="#257453" text-anchor="middle" font-weight="700">Regression</text>
+<rect x="70" y="375" width="220" height="75" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="180.0" y="420.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">{S}</text>
+<rect x="370" y="375" width="220" height="75" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="420.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">{L}</text>
+<rect x="670" y="375" width="220" height="75" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="780.0" y="420.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">{A}</text>
+<line x1="370" y1="412" x2="290" y2="412" stroke="#257453" stroke-width="3"/>
+<polygon points="290,412 304.0,419.0 304.0,405.0" fill="#257453"/>
+<line x1="670" y1="412" x2="590" y2="412" stroke="#257453" stroke-width="3"/>
+<polygon points="590,412 604.0,419.0 604.0,405.0" fill="#257453"/>
+<text x="480" y="540" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="700">transport → analyse</text>
+</svg>

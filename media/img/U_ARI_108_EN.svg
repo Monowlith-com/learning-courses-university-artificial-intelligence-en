@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Message passing in a three-node graph</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Message passing in a three-node graph</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="100" y="187" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">h^0</text>
+<line x1="290" y1="180" x2="440" y2="180" stroke="#687586" stroke-width="3"/>
+<line x1="520" y1="180" x2="670" y2="180" stroke="#687586" stroke-width="3"/>
+<circle cx="250" cy="180" r="39" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="250" y="188" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">1</text>
+<circle cx="480" cy="180" r="39" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480" y="188" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">3</text>
+<circle cx="710" cy="180" r="39" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="710" y="188" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">5</text>
+<line x1="250" y1="219" x2="250" y2="306" stroke="#687586" stroke-width="3"/>
+<polygon points="250,306 257.0,292.0 243.0,292.0" fill="#687586"/>
+<line x1="480" y1="219" x2="480" y2="306" stroke="#687586" stroke-width="3"/>
+<polygon points="480,306 487.0,292.0 473.0,292.0" fill="#687586"/>
+<line x1="710" y1="219" x2="710" y2="306" stroke="#687586" stroke-width="3"/>
+<polygon points="710,306 717.0,292.0 703.0,292.0" fill="#687586"/>
+<text x="100" y="352" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">h^1</text>
+<line x1="290" y1="345" x2="440" y2="345" stroke="#687586" stroke-width="3"/>
+<line x1="520" y1="345" x2="670" y2="345" stroke="#687586" stroke-width="3"/>
+<circle cx="250" cy="345" r="39" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="250" y="353" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">2</text>
+<circle cx="480" cy="345" r="39" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480" y="353" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">3</text>
+<circle cx="710" cy="345" r="39" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="710" y="353" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">4</text>
+<line x1="250" y1="384" x2="250" y2="471" stroke="#687586" stroke-width="3"/>
+<polygon points="250,471 257.0,457.0 243.0,457.0" fill="#687586"/>
+<line x1="480" y1="384" x2="480" y2="471" stroke="#687586" stroke-width="3"/>
+<polygon points="480,471 487.0,457.0 473.0,457.0" fill="#687586"/>
+<line x1="710" y1="384" x2="710" y2="471" stroke="#687586" stroke-width="3"/>
+<polygon points="710,471 717.0,457.0 703.0,457.0" fill="#687586"/>
+<text x="100" y="517" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">h^2</text>
+<line x1="290" y1="510" x2="440" y2="510" stroke="#687586" stroke-width="3"/>
+<line x1="520" y1="510" x2="670" y2="510" stroke="#687586" stroke-width="3"/>
+<circle cx="250" cy="510" r="39" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="250" y="518" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">2.5</text>
+<circle cx="480" cy="510" r="39" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480" y="518" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">3</text>
+<circle cx="710" cy="510" r="39" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="710" y="518" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">3.5</text>
+<text x="250" y="115" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">A</text>
+<text x="480" y="115" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">B</text>
+<text x="710" y="115" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">C</text>
+</svg>

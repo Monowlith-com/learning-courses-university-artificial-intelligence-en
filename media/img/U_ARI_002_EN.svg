@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Observation and hidden state</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,3 L0,6 z" fill="#536477"/></marker></defs>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="32" fill="#243547" text-anchor="middle" font-weight="bold">Observation and hidden state</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="3"/>
+<rect x="105" y="145" width="230" height="80" rx="9" fill="#fff" stroke="#687586" stroke-width="2.5"/>
+<text x="220.0" y="194.0" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="bold">19 °C</text>
+<rect x="625" y="145" width="230" height="80" rx="9" fill="#fff" stroke="#687586" stroke-width="2.5"/>
+<text x="740.0" y="194.0" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="bold">21 °C</text>
+<rect x="365" y="305" width="230" height="80" rx="9" fill="#fff" stroke="#23629b" stroke-width="2.5"/>
+<text x="480.0" y="354.0" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="bold">20 °C</text>
+<line x1="265" y1="225" x2="415" y2="305" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="695" y1="225" x2="545" y2="305" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<text x="480" y="125" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="normal">Possible states</text>
+<text x="480" y="423" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="normal">Ambiguous reading</text>
+<text x="480" y="515" font-family="Arial, sans-serif" font-size="27" fill="#257453" text-anchor="middle" font-weight="bold">19 °C ± 0.5 °C → 19 °C</text>
+</svg>

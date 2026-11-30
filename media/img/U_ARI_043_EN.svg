@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Utility comparison under uncertain fault state</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Utility comparison under uncertain fault state</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="150" y1="420.0" x2="810" y2="420.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="130" y="428.0" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="end" font-weight="400">-12</text>
+<line x1="150" y1="340.0" x2="810" y2="340.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="130" y="348.0" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="end" font-weight="400">-6</text>
+<line x1="150" y1="260.0" x2="810" y2="260.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="130" y="268.0" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="end" font-weight="400">0</text>
+<line x1="150" y1="180.0" x2="810" y2="180.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="130" y="188.0" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="end" font-weight="400">6</text>
+<line x1="150" y1="420.0" x2="150" y2="180.0" stroke="#243547" stroke-width="3"/>
+<line x1="150" y1="420.0" x2="810" y2="420.0" stroke="#243547" stroke-width="3"/>
+<text x="150" y="455" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">0</text>
+<text x="315.0" y="455" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">0.25</text>
+<text x="480.0" y="455" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">0.5</text>
+<text x="645.0" y="455" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">0.75</text>
+<text x="810" y="455" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<line x1="150" y1="180.0" x2="810" y2="420.0" stroke="#23629b" stroke-width="4"/>
+<line x1="150" y1="246.66666666666666" x2="810" y2="246.66666666666666" stroke="#257453" stroke-width="4"/>
+<line x1="333.33333333333337" y1="246.66666666666666" x2="333.33333333333337" y2="420" stroke="#687586" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="333.33333333333337" y="490" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="700">p = 5/18</text>
+<text x="220" y="145" font-family="Arial, sans-serif" font-size="26" fill="#23629b" text-anchor="middle" font-weight="700">6 − 18p</text>
+<text x="720" y="215" font-family="Arial, sans-serif" font-size="26" fill="#257453" text-anchor="middle" font-weight="700">EU = 1</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">p: fault probability</text>
+</svg>

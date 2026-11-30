@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Safety and liveness on a trace</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Safety and liveness on a trace</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="115" cy="225" r="38" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="115" y="233" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">req</text>
+<line x1="153" y1="225" x2="287" y2="225" stroke="#687586" stroke-width="3"/>
+<polygon points="287,225 273.0,218.0 273.0,232.0" fill="#687586"/>
+<circle cx="325" cy="225" r="38" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="325" y="233" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">∅</text>
+<line x1="363" y1="225" x2="497" y2="225" stroke="#687586" stroke-width="3"/>
+<polygon points="497,225 483.0,218.0 483.0,232.0" fill="#687586"/>
+<circle cx="535" cy="225" r="38" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="535" y="233" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">ack</text>
+<line x1="573" y1="225" x2="707" y2="225" stroke="#687586" stroke-width="3"/>
+<polygon points="707,225 693.0,218.0 693.0,232.0" fill="#687586"/>
+<circle cx="745" cy="225" r="38" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="745" y="233" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">∅</text>
+<text x="850" y="233" font-family="Arial, sans-serif" font-size="32" fill="#243547" text-anchor="middle" font-weight="400">…</text>
+<text x="480" y="308" font-family="Arial, sans-serif" font-size="26" fill="#257453" text-anchor="middle" font-weight="400">G(req → F ack): ✓</text>
+<circle cx="115" cy="445" r="38" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="115" y="453" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">req</text>
+<line x1="153" y1="445" x2="287" y2="445" stroke="#687586" stroke-width="3"/>
+<polygon points="287,445 273.0,438.0 273.0,452.0" fill="#687586"/>
+<circle cx="325" cy="445" r="38" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="325" y="453" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">∅</text>
+<line x1="363" y1="445" x2="497" y2="445" stroke="#687586" stroke-width="3"/>
+<polygon points="497,445 483.0,438.0 483.0,452.0" fill="#687586"/>
+<circle cx="535" cy="445" r="38" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="535" y="453" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">∅</text>
+<line x1="573" y1="445" x2="707" y2="445" stroke="#687586" stroke-width="3"/>
+<polygon points="707,445 693.0,438.0 693.0,452.0" fill="#687586"/>
+<circle cx="745" cy="445" r="38" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="745" y="453" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">∅</text>
+<text x="850" y="453" font-family="Arial, sans-serif" font-size="32" fill="#243547" text-anchor="middle" font-weight="400">…</text>
+<text x="480" y="528" font-family="Arial, sans-serif" font-size="26" fill="#b24c39" text-anchor="middle" font-weight="400">G(req → F ack): ✗</text>
+</svg>

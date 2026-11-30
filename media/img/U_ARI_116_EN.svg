@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Relative preference against a reference model</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Relative preference against a reference model</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="90" y="145" width="330" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="255.0" y="190.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">πθ(yw) / πref(yw) = 2</text>
+<rect x="540" y="145" width="330" height="75" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="705.0" y="190.5" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">πθ(yl) / πref(yl) = 2/3</text>
+<line x1="255" y1="220" x2="385" y2="310" stroke="#687586" stroke-width="3"/>
+<polygon points="385,310 377.47377916879924,296.2757149548693 369.50483946517494,307.7864056378821" fill="#687586"/>
+<line x1="705" y1="220" x2="575" y2="310" stroke="#687586" stroke-width="3"/>
+<polygon points="575,310 590.495160534825,307.7864056378821 582.5262208312007,296.2757149548693" fill="#687586"/>
+<rect x="330" y="310" width="300" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="355.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Δ = ln 3</text>
+<line x1="480" y1="385" x2="480" y2="450" stroke="#687586" stroke-width="3"/>
+<polygon points="480,450 487.0,436.0 473.0,436.0" fill="#687586"/>
+<rect x="300" y="450" width="360" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="500.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">σ(Δ) = 0.75</text>
+<text x="480" y="575" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">L ≈ 0.2877</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Task allocation with acknowledgement</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Task allocation with acknowledgement</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="330" y="105" width="300" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="148.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Coordinator</text>
+<rect x="90" y="285" width="200" height="75" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="190.0" y="330.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">R1</text>
+<rect x="670" y="285" width="200" height="75" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="770.0" y="330.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">R2</text>
+<line x1="365" y1="175" x2="200" y2="285" stroke="#687586" stroke-width="3"/>
+<polygon points="200,285 215.5316054943064,283.0585493132117 207.7658027471532,271.4098451924819" fill="#687586"/>
+<line x1="595" y1="175" x2="760" y2="285" stroke="#687586" stroke-width="3"/>
+<polygon points="760,285 752.2341972528468,271.4098451924819 744.4683945056936,283.0585493132117" fill="#687586"/>
+<text x="220" y="215" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">X / ID 1</text>
+<text x="740" y="215" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">Y / ID 2</text>
+<line x1="290" y1="310" x2="440" y2="175" stroke="#257453" stroke-width="3"/>
+<polygon points="440,175 424.9111288311825,179.16244721898414 434.27663507389684,189.56856526644447" fill="#257453"/>
+<line x1="670" y1="310" x2="520" y2="175" stroke="#257453" stroke-width="3"/>
+<polygon points="520,175 525.7233649261033,189.56856526644447 535.0888711688175,179.16244721898414" fill="#257453"/>
+<text x="480" y="265" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">ACK</text>
+<rect x="90" y="405" width="200" height="60" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="190.0" y="443.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">X = 2</text>
+<rect x="670" y="405" width="200" height="60" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="770.0" y="443.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">Y = 4</text>
+<text x="480" y="510" font-family="Arial, sans-serif" font-size="28" fill="#257453" text-anchor="middle" font-weight="700">2 + 4 = 6 &lt; 6 + 3 = 9</text>
+<text x="480" y="555" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">ID 1 → retry ≠ new job</text>
+</svg>

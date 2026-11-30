@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Graph pattern with a shared variable</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Graph pattern with a shared variable</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="65" y="180" width="175" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="152.5" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">s1</text>
+<rect x="365" y="180" width="230" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">roomA</text>
+<rect x="750" y="180" width="135" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="817.5" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">2</text>
+<line x1="240" y1="215" x2="365" y2="215" stroke="#257453" stroke-width="3"/>
+<polygon points="365,215 351.0,208.0 351.0,222.0" fill="#257453"/>
+<line x1="595" y1="215" x2="750" y2="215" stroke="#257453" stroke-width="3"/>
+<polygon points="750,215 736.0,208.0 736.0,222.0" fill="#257453"/>
+<text x="300" y="195" font-family="Arial, sans-serif" font-size="18" fill="#257453" text-anchor="middle" font-weight="400">locatedIn</text>
+<text x="670" y="195" font-family="Arial, sans-serif" font-size="18" fill="#257453" text-anchor="middle" font-weight="400">floor</text>
+<rect x="65" y="360" width="175" height="70" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="152.5" y="403.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">s2</text>
+<rect x="365" y="360" width="230" height="70" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="480.0" y="403.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">roomB</text>
+<rect x="750" y="360" width="135" height="70" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="817.5" y="403.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1</text>
+<line x1="240" y1="395" x2="365" y2="395" stroke="#687586" stroke-width="3"/>
+<polygon points="365,395 351.0,388.0 351.0,402.0" fill="#687586"/>
+<line x1="595" y1="395" x2="750" y2="395" stroke="#687586" stroke-width="3"/>
+<polygon points="750,395 736.0,388.0 736.0,402.0" fill="#687586"/>
+<text x="300" y="375" font-family="Arial, sans-serif" font-size="18" fill="#687586" text-anchor="middle" font-weight="400">locatedIn</text>
+<text x="670" y="375" font-family="Arial, sans-serif" font-size="18" fill="#687586" text-anchor="middle" font-weight="400">floor</text>
+<text x="480" y="540" font-family="Arial, sans-serif" font-size="30" fill="#257453" text-anchor="middle" font-weight="700">?s = :s1</text>
+</svg>

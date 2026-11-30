@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>From literature evidence to a testable research question</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">From literature evidence to a testable research question</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="80" y="145" width="100" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="130.0" y="185.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A</text>
+<rect x="210" y="145" width="380" height="65" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="400.0" y="185.5" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">Static</text>
+<line x1="590" y1="177" x2="665" y2="295" stroke="#257453" stroke-width="3"/>
+<polygon points="665,295 663.3979142961483,279.4297295656911 651.5825322302418,286.93950630249606" fill="#257453"/>
+<rect x="80" y="245" width="100" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="130.0" y="285.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">B</text>
+<rect x="210" y="245" width="380" height="65" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="400.0" y="285.5" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">Path length only</text>
+<line x1="590" y1="277" x2="665" y2="295" stroke="#257453" stroke-width="3"/>
+<polygon points="665,295 653.0201884396,284.9260675514818 649.7529671049455,298.5394897792091" fill="#257453"/>
+<rect x="80" y="345" width="100" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="130.0" y="385.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">C</text>
+<rect x="210" y="345" width="380" height="65" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="400.0" y="385.5" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">Different action space</text>
+<line x1="590" y1="377" x2="665" y2="295" stroke="#257453" stroke-width="3"/>
+<polygon points="665,295 650.3859654554783,300.606246010614 660.7165760817782,310.05497524198574" fill="#257453"/>
+<rect x="665" y="240" width="240" height="110" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="785.0" y="303.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">A* + Filter</text>
+<text x="480" y="520" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Fictional literature matrix</text>
+</svg>

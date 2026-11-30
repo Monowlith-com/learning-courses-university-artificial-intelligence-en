@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Behavioral cloning and iterative dataset aggregation</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="29" fill="#243547" text-anchor="middle" font-weight="700">Behavioral cloning and iterative dataset aggregation</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="480" y="120" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">D₀: 100 N</text>
+<rect x="90" y="165" width="330" height="80" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="255.0" y="213.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">N → straight</text>
+<rect x="540" y="165" width="330" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="705.0" y="213.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">20 V → correct</text>
+<line x1="255" y1="245" x2="400" y2="350" stroke="#687586" stroke-width="3"/>
+<polygon points="400,350 392.7663789834606,336.119267779073 384.5552416133348,347.45845748067535" fill="#687586"/>
+<line x1="705" y1="245" x2="560" y2="350" stroke="#687586" stroke-width="3"/>
+<polygon points="560,350 575.4447583866652,347.45845748067535 567.2336210165395,336.119267779073" fill="#687586"/>
+<rect x="290" y="350" width="380" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="398.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">D₁: 100 N + 20 V</text>
+<text x="480" y="500" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">20 / 120 = 16.7%</text>
+</svg>

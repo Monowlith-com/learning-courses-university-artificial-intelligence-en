@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Reachability through rule chaining</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Reachability through rule chaining</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="140" cy="200" r="28" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="140" y="208" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">a</text>
+<circle cx="480" cy="200" r="28" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480" y="208" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">b</text>
+<circle cx="820" cy="200" r="28" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="820" y="208" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">c</text>
+<line x1="169" y1="200" x2="451" y2="200" stroke="#23629b" stroke-width="3"/>
+<polygon points="451,200 437.0,193.0 437.0,207.0" fill="#23629b"/>
+<line x1="509" y1="200" x2="791" y2="200" stroke="#23629b" stroke-width="3"/>
+<polygon points="791,200 777.0,193.0 777.0,207.0" fill="#23629b"/>
+<text x="310" y="180" font-family="Arial, sans-serif" font-size="22" fill="#23629b" text-anchor="middle" font-weight="400">edge</text>
+<text x="650" y="180" font-family="Arial, sans-serif" font-size="22" fill="#23629b" text-anchor="middle" font-weight="400">edge</text>
+<rect x="80" y="320" width="800" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="363.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">reach(a,b), reach(b,c)</text>
+<line x1="480" y1="390" x2="480" y2="445" stroke="#687586" stroke-width="3"/>
+<polygon points="480,445 487.0,431.0 473.0,431.0" fill="#687586"/>
+<rect x="250" y="445" width="460" height="75" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="490.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">reach(a,c)</text>
+<text x="480" y="565" font-family="Arial, sans-serif" font-size="25" fill="#257453" text-anchor="middle" font-weight="700">Round 2</text>
+</svg>

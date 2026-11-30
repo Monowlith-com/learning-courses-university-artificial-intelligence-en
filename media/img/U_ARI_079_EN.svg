@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Decision between automation and human review</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Decision between automation and human review</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="120" y="205" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">p = 0.1</text>
+<rect x="250" y="170" width="220.0" height="60" fill="#23629b"/>
+<text x="485.0" y="208" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="start" font-weight="400">2.0</text>
+<text x="120" y="355" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">p = 0.25</text>
+<rect x="250" y="320" width="550.0" height="60" fill="#b24c39"/>
+<text x="815.0" y="358" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="start" font-weight="400">5.0</text>
+<line x1="580" y1="125" x2="580" y2="430" stroke="#257453" stroke-width="4" stroke-dasharray="8 6"/>
+<text x="580" y="465" font-family="Arial, sans-serif" font-size="25" fill="#257453" text-anchor="middle" font-weight="400">R = 3</text>
+<text x="480" y="545" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">p* = 3 / 20 = 0.15</text>
+</svg>

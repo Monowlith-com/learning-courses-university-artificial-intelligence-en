@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Attention weights two information sources</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Attention weights two information sources</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="360" y="110" width="240" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="150.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">q = 1</text>
+<line x1="420" y1="175" x2="260" y2="260" stroke="#687586" stroke-width="3"/>
+<polygon points="260,260 275.647706654136,259.6136368727374 269.0795334906715,247.25001680033364" fill="#687586"/>
+<line x1="540" y1="175" x2="700" y2="260" stroke="#687586" stroke-width="3"/>
+<polygon points="700,260 690.9204665093285,247.25001680033364 684.352293345864,259.6136368727374" fill="#687586"/>
+<rect x="120" y="260" width="280" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="260.0" y="308.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">k₁ = ln 3; v₁ = 2</text>
+<rect x="560" y="260" width="280" height="80" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="700.0" y="308.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">k₂ = 0; v₂ = 6</text>
+<text x="260" y="385" font-family="Arial, sans-serif" font-size="30" fill="#257453" text-anchor="middle" font-weight="400">a₁ = 0.75</text>
+<text x="700" y="385" font-family="Arial, sans-serif" font-size="30" fill="#23629b" text-anchor="middle" font-weight="400">a₂ = 0.25</text>
+<line x1="260" y1="405" x2="420" y2="480" stroke="#257453" stroke-width="3"/>
+<polygon points="420,480 410.2946120301909,467.71971318105784 404.3525377629608,480.39613828448205" fill="#257453"/>
+<line x1="700" y1="405" x2="540" y2="480" stroke="#23629b" stroke-width="3"/>
+<polygon points="540,480 555.6474622370392,480.39613828448205 549.7053879698092,467.71971318105784" fill="#23629b"/>
+<rect x="360" y="480" width="240" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="523.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">o = 3</text>
+</svg>

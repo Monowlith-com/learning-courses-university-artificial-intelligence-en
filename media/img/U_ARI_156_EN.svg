@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Controlled comparison of three agents</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Controlled comparison of three agents</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="110" y="184" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">R</text>
+<rect x="180" y="150" width="490" height="60" fill="#687586"/>
+<text x="690" y="190" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="start" font-weight="400">70%</text>
+<text x="110" y="294" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">A</text>
+<rect x="180" y="260" width="560" height="60" fill="#23629b"/>
+<text x="760" y="300" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="start" font-weight="400">80%</text>
+<text x="110" y="404" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">B</text>
+<rect x="180" y="370" width="602" height="60" fill="#257453"/>
+<text x="802" y="410" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="start" font-weight="400">86%</text>
+<text x="480" y="535" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">B − A = 6 pp</text>
+</svg>

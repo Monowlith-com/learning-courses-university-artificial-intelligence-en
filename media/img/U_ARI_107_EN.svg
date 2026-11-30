@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Masking and prediction of a missing token</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Masking and prediction of a missing token</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="140" y="120" width="210" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="245.0" y="163.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">pump</text>
+<rect x="375" y="120" width="210" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="163.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">is</text>
+<rect x="610" y="120" width="210" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="715.0" y="163.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">[MASK]</text>
+<line x1="480" y1="190" x2="480" y2="245" stroke="#687586" stroke-width="3"/>
+<polygon points="480,245 487.0,231.0 473.0,231.0" fill="#687586"/>
+<rect x="340" y="245" width="280" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="288.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Encoder</text>
+<line x1="480" y1="315" x2="480" y2="365" stroke="#687586" stroke-width="3"/>
+<polygon points="480,365 487.0,351.0 473.0,351.0" fill="#687586"/>
+<text x="280" y="410" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="end" font-weight="400">active</text>
+<rect x="300" y="390" width="400.0" height="28" fill="#257453"/>
+<text x="715.0" y="412" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">0.8</text>
+<text x="280" y="470" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="end" font-weight="400">defective</text>
+<rect x="300" y="450" width="75.0" height="28" fill="#687586"/>
+<text x="390.0" y="472" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">0.15</text>
+<text x="280" y="530" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="end" font-weight="400">unknown</text>
+<rect x="300" y="510" width="25.0" height="28" fill="#687586"/>
+<text x="340.0" y="532" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">0.05</text>
+<text x="480" y="590" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">L = −ln(0.8) ≈ 0.2231</text>
+</svg>

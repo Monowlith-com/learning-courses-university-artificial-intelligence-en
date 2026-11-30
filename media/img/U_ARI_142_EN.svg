@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Local threshold rule and global neighborhoods</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Local threshold rule and global neighborhoods</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="65" y="145" width="105" height="85" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="117.5" y="195.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A</text>
+<rect x="184" y="145" width="105" height="85" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="236.5" y="195.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A</text>
+<rect x="303" y="145" width="105" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="355.5" y="195.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<rect x="422" y="145" width="105" height="85" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="474.5" y="195.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A</text>
+<rect x="541" y="145" width="105" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="593.5" y="195.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<rect x="660" y="145" width="105" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="712.5" y="195.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<rect x="779" y="145" width="105" height="85" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="831.5" y="195.5" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">·</text>
+<text x="480" y="275" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">2 / 5 = 0.4</text>
+<rect x="65" y="350" width="105" height="85" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="117.5" y="400.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A</text>
+<rect x="184" y="350" width="105" height="85" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="236.5" y="400.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A</text>
+<rect x="303" y="350" width="105" height="85" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="355.5" y="400.5" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">·</text>
+<rect x="422" y="350" width="105" height="85" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="474.5" y="400.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A</text>
+<rect x="541" y="350" width="105" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="593.5" y="400.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<rect x="660" y="350" width="105" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="712.5" y="400.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<rect x="779" y="350" width="105" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="831.5" y="400.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<text x="480" y="480" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">3 / 4 = 0.75</text>
+<text x="480" y="555" font-family="Arial, sans-serif" font-size="30" fill="#257453" text-anchor="middle" font-weight="700">Δ = +0.35</text>
+</svg>

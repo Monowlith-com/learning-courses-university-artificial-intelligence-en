@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Image features and proprioception as policy inputs</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Image features and proprioception as policy inputs</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="80" y="150" width="330" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="245.0" y="193.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">e = 0.4</text>
+<rect x="550" y="150" width="330" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="715.0" y="193.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">q = 0.2</text>
+<line x1="245" y1="220" x2="420" y2="320" stroke="#687586" stroke-width="3"/>
+<polygon points="420,320 411.3175685787554,306.9763528681331 404.37162344175977,319.1317568578756" fill="#687586"/>
+<line x1="715" y1="220" x2="540" y2="320" stroke="#687586" stroke-width="3"/>
+<polygon points="540,320 555.6283765582403,319.1317568578756 548.6824314212446,306.9763528681331" fill="#687586"/>
+<text x="290" y="280" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">× 0.5</text>
+<text x="675" y="280" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">× −0.25</text>
+<rect x="330" y="320" width="300" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="363.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">a = 0.15</text>
+<text x="480" y="470" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">½(0.15 − 0.2)² = 0.00125</text>
+<text x="480" y="530" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">w = 0.502 → a = 0.1508</text>
+</svg>

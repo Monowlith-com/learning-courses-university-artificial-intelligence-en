@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>TD error as feedback for actor and critic</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">TD error as feedback for actor and critic</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="80" y="155" width="300" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="230.0" y="198.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">V(s) = 2</text>
+<rect x="580" y="155" width="300" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="730.0" y="198.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">r + γV(s′) = 3.7</text>
+<line x1="380" y1="190" x2="580" y2="190" stroke="#687586" stroke-width="3"/>
+<polygon points="580,190 566.0,183.0 566.0,197.0" fill="#687586"/>
+<rect x="330" y="290" width="300" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="333.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">δ = 1.7</text>
+<line x1="230" y1="225" x2="420" y2="290" stroke="#687586" stroke-width="3"/>
+<polygon points="420,290 409.01951796409395,278.84522459844464 404.48789045721213,292.0915203877916" fill="#687586"/>
+<line x1="730" y1="225" x2="540" y2="290" stroke="#687586" stroke-width="3"/>
+<polygon points="540,290 555.5121095427879,292.0915203877916 550.980482035906,278.84522459844464" fill="#687586"/>
+<rect x="80" y="445" width="350" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="255.0" y="490.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">V(s) ← 2.17</text>
+<rect x="530" y="445" width="350" height="75" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="705.0" y="490.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">θ ← 0.17</text>
+<line x1="420" y1="360" x2="255" y2="445" stroke="#687586" stroke-width="3"/>
+<polygon points="255,445 270.6513399176926,444.8114296395459 264.2399476622523,432.36578584957346" fill="#687586"/>
+<line x1="540" y1="360" x2="705" y2="445" stroke="#687586" stroke-width="3"/>
+<polygon points="705,445 695.7600523377478,432.36578584957346 689.3486600823073,444.8114296395459" fill="#687586"/>
+</svg>

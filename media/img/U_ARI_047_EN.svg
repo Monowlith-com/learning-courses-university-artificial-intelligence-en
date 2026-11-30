@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Convergence of synchronous value iteration</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Convergence of synchronous value iteration</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="150" y1="470.0" x2="770" y2="470.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="130" y="476.0" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="end" font-weight="400">0</text>
+<line x1="150" y1="404.0" x2="770" y2="404.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="130" y="410.0" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="end" font-weight="400">2</text>
+<line x1="150" y1="338.0" x2="770" y2="338.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="130" y="344.0" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="end" font-weight="400">4</text>
+<line x1="150" y1="272.0" x2="770" y2="272.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="130" y="278.0" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="end" font-weight="400">6</text>
+<line x1="150" y1="206.0" x2="770" y2="206.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="130" y="212.0" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="end" font-weight="400">8</text>
+<line x1="150" y1="140.0" x2="770" y2="140.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="130" y="146.0" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="end" font-weight="400">10</text>
+<line x1="150" y1="470" x2="770" y2="470" stroke="#243547" stroke-width="3"/>
+<line x1="150" y1="470" x2="150" y2="140" stroke="#243547" stroke-width="3"/>
+<polyline points="150.0,470.0 201.66666666666666,305.0 253.33333333333331,239.0 305.0,204.34999999999997 356.66666666666663,187.19 408.3333333333333,178.5935 460.0,174.2969 511.6666666666667,172.148435 563.3333333333333,171.07421899999997 615.0,170.53710935000004 666.6666666666666,170.26855469000003 718.3333333333334,170.1342773435 770.0,170.0671386719" fill="none" stroke="#257453" stroke-width="4"/>
+<line x1="150" y1="169.99999999999994" x2="770" y2="169.99999999999994" stroke="#257453" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="900" y="175.99999999999994" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">G</text>
+<polyline points="150.0,470.0 201.66666666666666,470.0 253.33333333333331,387.5 305.0,354.5 356.66666666666663,337.17499999999995 408.3333333333333,328.595 460.0,324.29675 511.6666666666667,322.14845 563.3333333333333,321.07421750000003 615.0,320.5371095 666.6666666666666,320.268554675 718.3333333333334,320.134277345 770.0,320.06713867175" fill="none" stroke="#23629b" stroke-width="4"/>
+<line x1="150" y1="320.0" x2="770" y2="320.0" stroke="#23629b" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="900" y="326.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">D</text>
+<text x="150.0" y="505" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="middle" font-weight="400">0</text>
+<text x="305.0" y="505" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="middle" font-weight="400">3</text>
+<text x="460.0" y="505" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="middle" font-weight="400">6</text>
+<text x="615.0" y="505" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="middle" font-weight="400">9</text>
+<text x="770.0" y="505" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="middle" font-weight="400">12</text>
+<text x="460" y="550" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">k</text>
+</svg>

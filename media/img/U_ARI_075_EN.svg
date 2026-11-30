@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Predicting two subsequent tokens with a bigram model</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="29" fill="#243547" text-anchor="middle" font-weight="700">Predicting two subsequent tokens with a bigram model</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="100" cy="300" r="46" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="100" y="308" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700">START</text>
+<circle cx="350" cy="170" r="36" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="350" y="178" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">A</text>
+<line x1="146" y1="300" x2="314" y2="170" stroke="#687586" stroke-width="3"/>
+<polygon points="314,170 298.64392723265746,173.0316710184453 307.21169315435077,184.1038608249412" fill="#687586"/>
+<text x="230" y="217.0" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">0.75</text>
+<circle cx="350" cy="430" r="36" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="350" y="438" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">B</text>
+<line x1="146" y1="300" x2="314" y2="430" stroke="#687586" stroke-width="3"/>
+<polygon points="314,430 307.21169315435077,415.8961391750588 298.64392723265746,426.9683289815547" fill="#687586"/>
+<text x="230" y="347.0" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">0.25</text>
+<line x1="386" y1="170" x2="630" y2="125" stroke="#687586" stroke-width="3"/>
+<polygon points="630,125 614.962611640201,120.65523863525507 617.5017578923246,134.42305386899227" fill="#687586"/>
+<text x="505" y="133.5" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">0.2</text>
+<rect x="645" y="95" width="245" height="60" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="767.5" y="133.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">AA : 0.15</text>
+<line x1="386" y1="170" x2="630" y2="240" stroke="#687586" stroke-width="3"/>
+<polygon points="630,240 618.473166092473,229.41075545337227 614.6125040181815,242.86792039804502" fill="#687586"/>
+<text x="505" y="191.0" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">0.8</text>
+<rect x="645" y="210" width="245" height="60" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="767.5" y="248.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">AB : 0.60</text>
+<line x1="386" y1="430" x2="630" y2="360" stroke="#687586" stroke-width="3"/>
+<polygon points="630,360 614.6125040181815,357.13207960195496 618.473166092473,370.5892445466277" fill="#687586"/>
+<text x="505" y="381.0" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">0.4</text>
+<rect x="645" y="330" width="245" height="60" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="767.5" y="368.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">BA : 0.10</text>
+<line x1="386" y1="430" x2="630" y2="485" stroke="#687586" stroke-width="3"/>
+<polygon points="630,485 617.8819121846327,475.09283351815236 614.8034141253015,488.75017036318525" fill="#687586"/>
+<text x="505" y="443.5" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">0.6</text>
+<rect x="645" y="455" width="245" height="60" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="767.5" y="493.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">BB : 0.15</text>
+<text x="480" y="565" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="700">P(AB) = 0.75 × 0.8 = 0.60</text>
+</svg>

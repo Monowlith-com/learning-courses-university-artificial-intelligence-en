@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Two frontiers and meeting point</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Two frontiers and meeting point</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="134.0" y1="235.0" x2="260.0" y2="235.0" stroke="#23629b" stroke-width="3"/>
+<polygon points="260.0,235.0 246.0,228.0 246.0,242.0" fill="#23629b"/>
+<line x1="319.0" y1="235.0" x2="450.0" y2="235.0" stroke="#23629b" stroke-width="3"/>
+<polygon points="450.0,235.0 436.0,228.0 436.0,242.0" fill="#23629b"/>
+<line x1="509.0" y1="235.0" x2="640.0" y2="235.0" stroke="#257453" stroke-width="3"/>
+<polygon points="640.0,235.0 626.0,228.0 626.0,242.0" fill="#257453"/>
+<line x1="699.0" y1="235.0" x2="825.0" y2="235.0" stroke="#257453" stroke-width="3"/>
+<polygon points="825.0,235.0 811.0,228.0 811.0,242.0" fill="#257453"/>
+<line x1="126.06758409168675" y1="254.9287957624064" x2="268.20594749135853" y2="389.3840043837175" stroke="#687586" stroke-width="3"/>
+<polygon points="268.20594749135853,389.3840043837175 262.8457886311251,374.6779275107694 253.22499067685996,384.8484853481354" fill="#687586"/>
+<line x1="319.0" y1="410.0" x2="450.0" y2="410.0" stroke="#687586" stroke-width="3"/>
+<polygon points="450.0,410.0 436.0,403.0 436.0,417.0" fill="#687586"/>
+<line x1="509.0" y1="410.0" x2="640.0" y2="410.0" stroke="#687586" stroke-width="3"/>
+<polygon points="640.0,410.0 626.0,403.0 626.0,417.0" fill="#687586"/>
+<circle cx="105" cy="235" r="28" fill="white" stroke="#243547" stroke-width="3"/>
+<text x="105" y="243" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="700">S</text>
+<circle cx="290" cy="235" r="28" fill="white" stroke="#243547" stroke-width="3"/>
+<text x="290" y="243" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="700">A</text>
+<circle cx="480" cy="235" r="28" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480" y="243" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<circle cx="670" cy="235" r="28" fill="white" stroke="#243547" stroke-width="3"/>
+<text x="670" y="243" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="700">C</text>
+<circle cx="855" cy="235" r="28" fill="white" stroke="#243547" stroke-width="3"/>
+<text x="855" y="243" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="700">G</text>
+<circle cx="290" cy="410" r="28" fill="white" stroke="#243547" stroke-width="3"/>
+<text x="290" y="418" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="700">X</text>
+<circle cx="480" cy="410" r="28" fill="white" stroke="#243547" stroke-width="3"/>
+<text x="480" y="418" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="700">Y</text>
+<circle cx="670" cy="410" r="28" fill="white" stroke="#243547" stroke-width="3"/>
+<text x="670" y="418" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="700">Z</text>
+<text x="290" y="145" font-family="Arial, sans-serif" font-size="25" fill="#23629b" text-anchor="middle" font-weight="400">S → A → B</text>
+<text x="670" y="145" font-family="Arial, sans-serif" font-size="25" fill="#257453" text-anchor="middle" font-weight="400">G ← C ← B</text>
+<text x="480" y="540" font-family="Arial, sans-serif" font-size="26" fill="#257453" text-anchor="middle" font-weight="700">B: Meeting point · 4 edges</text>
+</svg>

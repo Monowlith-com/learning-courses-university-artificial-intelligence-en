@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Class hierarchy and instance inference</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Class hierarchy and instance inference</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="270" y="115" width="420" height="85" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="165.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Sensor(s1)</text>
+<line x1="480" y1="200" x2="480" y2="255" stroke="#687586" stroke-width="3"/>
+<polygon points="480,255 487.0,241.0 473.0,241.0" fill="#687586"/>
+<rect x="270" y="255" width="420" height="85" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="305.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Device(s1)</text>
+<line x1="480" y1="340" x2="480" y2="395" stroke="#687586" stroke-width="3"/>
+<polygon points="480,395 487.0,381.0 473.0,381.0" fill="#687586"/>
+<rect x="270" y="395" width="420" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="445.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">Asset(s1)</text>
+<text x="480" y="555" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">⊑ Subclass relation</text>
+</svg>

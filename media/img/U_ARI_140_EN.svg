@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Second-price auction with private valuations</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Second-price auction with private valuations</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="105" y="207" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">A</text>
+<rect x="160" y="180" width="620" height="55" fill="#257453"/>
+<text x="800" y="215" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="start" font-weight="400">10</text>
+<text x="105" y="312" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">B</text>
+<rect x="160" y="285" width="434" height="55" fill="#23629b"/>
+<text x="614" y="320" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="start" font-weight="400">7</text>
+<text x="105" y="417" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">C</text>
+<rect x="160" y="390" width="248" height="55" fill="#23629b"/>
+<text x="428" y="425" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="start" font-weight="400">4</text>
+<line x1="594" y1="145" x2="594" y2="450" stroke="#b24c39" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="480" y="500" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">Price = 7</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="28" fill="#257453" text-anchor="middle" font-weight="700">Utility A = 3</text>
+</svg>

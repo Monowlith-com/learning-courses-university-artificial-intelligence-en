@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Weighted and worst-group accuracy</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Weighted and worst-group accuracy</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="480" y="130" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">A: 95 / 90 %, B: 70 / 85 %</text>
+<text x="130" y="230" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Test</text>
+<rect x="230" y="200" width="540" height="40" fill="#23629b"/>
+<text x="785" y="228" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="start" font-weight="400">90%</text>
+<rect x="230" y="250" width="534" height="40" fill="#257453"/>
+<text x="779" y="278" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="start" font-weight="400">89%</text>
+<text x="130" y="380" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Deployment</text>
+<rect x="230" y="350" width="450" height="40" fill="#23629b"/>
+<text x="695" y="378" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="start" font-weight="400">75%</text>
+<rect x="230" y="400" width="516" height="40" fill="#257453"/>
+<text x="761" y="428" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="start" font-weight="400">86%</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">M1 = blue / M2 = green</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Assignment tree and backtracking</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,3 L0,6 z" fill="#536477"/></marker></defs>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="32" fill="#243547" text-anchor="middle" font-weight="bold">Assignment tree and backtracking</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="3"/>
+<rect x="370" y="120" width="220" height="65" rx="9" fill="#fff" stroke="#687586" stroke-width="2.5"/>
+<text x="480.0" y="161.5" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="bold">X ∈ {1,2}</text>
+<line x1="430" y1="185" x2="255" y2="260" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="530" y1="185" x2="705" y2="260" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="145" y="260" width="220" height="65" rx="9" fill="#fff" stroke="#687586" stroke-width="2.5"/>
+<text x="255.0" y="301.5" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="bold">X=1</text>
+<rect x="595" y="260" width="220" height="65" rx="9" fill="#fff" stroke="#687586" stroke-width="2.5"/>
+<text x="705.0" y="301.5" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="bold">X=2</text>
+<line x1="255" y1="325" x2="255" y2="390" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="705" y1="325" x2="705" y2="390" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<rect x="145" y="390" width="220" height="65" rx="9" fill="#fff" stroke="#687586" stroke-width="2.5"/>
+<text x="255.0" y="431.5" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="bold">Y=2</text>
+<rect x="595" y="390" width="220" height="65" rx="9" fill="#fff" stroke="#687586" stroke-width="2.5"/>
+<text x="705.0" y="431.5" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="bold">Y=1</text>
+<line x1="255" y1="455" x2="255" y2="510" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="705" y1="455" x2="705" y2="510" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<text x="255" y="545" font-family="Arial, sans-serif" font-size="25" fill="#b24c39" text-anchor="middle" font-weight="bold">Z &gt; 2: ∅</text>
+<text x="705" y="545" font-family="Arial, sans-serif" font-size="25" fill="#257453" text-anchor="middle" font-weight="bold">Z=2  ✓</text>
+</svg>

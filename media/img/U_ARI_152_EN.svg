@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Calibration and observed frequency</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Calibration and observed frequency</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="145" y1="490" x2="805" y2="490" stroke="#687586" stroke-width="3"/>
+<line x1="145" y1="490" x2="145" y2="130" stroke="#687586" stroke-width="3"/>
+<line x1="145" y1="490" x2="805" y2="130" stroke="#687586" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="145" y="522" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0</text>
+<text x="115" y="497" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0</text>
+<text x="277.0" y="522" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.2</text>
+<text x="115" y="425.0" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.2</text>
+<text x="409.0" y="522" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.4</text>
+<text x="115" y="353.0" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.4</text>
+<text x="541.0" y="522" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.6</text>
+<text x="115" y="281.0" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.6</text>
+<text x="673.0" y="522" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.8</text>
+<text x="115" y="209.0" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.8</text>
+<text x="805" y="522" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<text x="115" y="137" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<line x1="277.0" y1="418.0" x2="277.0" y2="382.0" stroke="#b24c39" stroke-width="4"/>
+<circle cx="277.0" cy="382.0" r="9" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="277.0" y="390.0" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<line x1="673.0" y1="202.0" x2="673.0" y2="238.00000000000003" stroke="#b24c39" stroke-width="4"/>
+<circle cx="673.0" cy="238.00000000000003" r="9" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="673.0" y="246.00000000000003" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<text x="480" y="560" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Prediction</text>
+<text x="480" y="112" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">Event rate (y) · ECE = 0.10</text>
+</svg>

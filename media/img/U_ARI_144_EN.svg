@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Distance to a linear decision boundary</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Distance to a linear decision boundary</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="480" y="145" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="400">g(x) = 1; ‖w‖₁ = 3</text>
+<line x1="100.0" y1="460" x2="850.0" y2="460" stroke="#687586" stroke-width="3"/>
+<line x1="225.0" y1="180" x2="225.0" y2="480" stroke="#b24c39" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="100.0" y="495" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">-0.5</text>
+<text x="225.0" y="495" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">0</text>
+<text x="350.0" y="495" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">0.5</text>
+<text x="475.0" y="495" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<text x="600.0" y="495" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">1.5</text>
+<text x="725.0" y="495" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">2</text>
+<text x="850.0" y="495" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">2.5</text>
+<text x="100" y="230" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="start" font-weight="400">ε=0.2</text>
+<line x1="325.0" y1="250" x2="625.0" y2="250" stroke="#257453" stroke-width="8"/>
+<circle cx="325.0" cy="250" r="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="325.0" y="258" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700"></text>
+<circle cx="625.0" cy="250" r="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="625.0" y="258" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700"></text>
+<text x="325.0" y="290" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">0.4</text>
+<text x="625.0" y="290" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">1.6</text>
+<text x="100" y="345" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="start" font-weight="400">ε=0.4</text>
+<line x1="175.0" y1="365" x2="775.0" y2="365" stroke="#b24c39" stroke-width="8"/>
+<circle cx="175.0" cy="365" r="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="175.0" y="373" font-family="Arial, sans-serif" font-size="23" fill="#b24c39" text-anchor="middle" font-weight="700"></text>
+<circle cx="775.0" cy="365" r="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="775.0" y="373" font-family="Arial, sans-serif" font-size="23" fill="#b24c39" text-anchor="middle" font-weight="700"></text>
+<text x="175.0" y="405" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">-0.2</text>
+<text x="775.0" y="405" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">2.2</text>
+</svg>

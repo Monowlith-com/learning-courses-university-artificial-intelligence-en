@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Bayesian network with a common parent</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Bayesian network with a common parent</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="480" cy="165" r="42" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480" y="173" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">F</text>
+<circle cx="250" cy="400" r="42" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="250" y="408" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">A</text>
+<circle cx="710" cy="400" r="42" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="710" y="408" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<line x1="450" y1="195" x2="280" y2="370" stroke="#687586" stroke-width="3"/>
+<polygon points="280,370 294.77595524570006,364.8355884578135 284.7340439136709,355.0805888781281" fill="#687586"/>
+<line x1="510" y1="195" x2="680" y2="370" stroke="#687586" stroke-width="3"/>
+<polygon points="680,370 675.2659560863292,355.0805888781281 665.2240447542999,364.8355884578135" fill="#687586"/>
+<text x="480" y="245" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="400">P(F=1)=0.1</text>
+<text x="250" y="485" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">P(A=1|F=1)=0.8</text>
+<text x="250" y="520" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">P(A=1|F=0)=0.2</text>
+<text x="710" y="485" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">P(B=1|F=1)=0.7</text>
+<text x="710" y="520" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">P(B=1|F=0)=0.1</text>
+</svg>

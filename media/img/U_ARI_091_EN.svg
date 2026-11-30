@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Experimental artifacts from input to evaluation</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Experimental artifacts from input to evaluation</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="25" y="165" width="205" height="80" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="127.5" y="213.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Inputs</text>
+<line x1="230" y1="205" x2="260" y2="205" stroke="#687586" stroke-width="3"/>
+<polygon points="260,205 246.0,198.0 246.0,212.0" fill="#687586"/>
+<rect x="260" y="165" width="205" height="80" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="362.5" y="213.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Configuration</text>
+<line x1="465" y1="205" x2="495" y2="205" stroke="#687586" stroke-width="3"/>
+<polygon points="495,205 481.0,198.0 481.0,212.0" fill="#687586"/>
+<rect x="495" y="165" width="205" height="80" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="597.5" y="213.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Raw results</text>
+<line x1="700" y1="205" x2="730" y2="205" stroke="#687586" stroke-width="3"/>
+<polygon points="730,205 716.0,198.0 716.0,212.0" fill="#687586"/>
+<rect x="730" y="165" width="205" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="832.5" y="213.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">Analysis</text>
+<text x="180" y="380" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Seed 11</text>
+<text x="180" y="430" font-family="Arial, sans-serif" font-size="31" fill="#257453" text-anchor="middle" font-weight="700">82/100</text>
+<text x="480" y="380" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Seed 22</text>
+<text x="480" y="430" font-family="Arial, sans-serif" font-size="31" fill="#257453" text-anchor="middle" font-weight="700">86/100</text>
+<text x="780" y="380" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Seed 33</text>
+<text x="780" y="430" font-family="Arial, sans-serif" font-size="31" fill="#257453" text-anchor="middle" font-weight="700">84/100</text>
+<text x="480" y="540" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">0.84 ± 0.02 (SD)</text>
+</svg>

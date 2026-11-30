@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Substitutions and unification</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Substitutions and unification</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="65" y="130" width="350" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="240.0" y="175.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">P(X,f(Y))</text>
+<rect x="545" y="130" width="350" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="720.0" y="175.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">P(a,f(b))</text>
+<line x1="240" y1="205" x2="340" y2="290" stroke="#687586" stroke-width="3"/>
+<polygon points="340,290 333.8663884920364,275.5993468943462 324.7993106106988,286.26649734297865" fill="#687586"/>
+<line x1="720" y1="205" x2="620" y2="290" stroke="#687586" stroke-width="3"/>
+<polygon points="620,290 635.2006893893013,286.26649734297865 626.1336115079637,275.5993468943462" fill="#687586"/>
+<rect x="190" y="290" width="580" height="80" rx="8" fill="white" stroke="#243547" stroke-width="3"/>
+<text x="480.0" y="338.0" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">X=a, f(Y)=f(b)</text>
+<line x1="480" y1="370" x2="480" y2="430" stroke="#687586" stroke-width="3"/>
+<polygon points="480,430 487.0,416.0 473.0,416.0" fill="#687586"/>
+<rect x="220" y="430" width="520" height="75" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="475.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">θ = {X↦a, Y↦b}</text>
+<text x="480" y="565" font-family="Arial, sans-serif" font-size="28" fill="#257453" text-anchor="middle" font-weight="700">P(a,f(b))</text>
+</svg>

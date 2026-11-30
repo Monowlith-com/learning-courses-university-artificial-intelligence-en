@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Interfaces of a hybrid inspection agent</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Interfaces of a hybrid inspection agent</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="25" y="170" width="205" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="127.5" y="215.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Score</text>
+<line x1="230" y1="207" x2="260" y2="207" stroke="#687586" stroke-width="3"/>
+<polygon points="260,207 246.0,200.0 246.0,214.0" fill="#687586"/>
+<rect x="260" y="170" width="205" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="362.5" y="215.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Rule</text>
+<line x1="465" y1="207" x2="495" y2="207" stroke="#687586" stroke-width="3"/>
+<polygon points="495,207 481.0,200.0 481.0,214.0" fill="#687586"/>
+<rect x="495" y="170" width="205" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="597.5" y="215.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Planner</text>
+<line x1="700" y1="207" x2="730" y2="207" stroke="#687586" stroke-width="3"/>
+<polygon points="730,207 716.0,200.0 716.0,214.0" fill="#687586"/>
+<rect x="730" y="170" width="205" height="75" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="832.5" y="215.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">Output</text>
+<line x1="362" y1="245" x2="362" y2="350" stroke="#b24c39" stroke-width="3"/>
+<polygon points="362,350 369.0,336.0 355.0,336.0" fill="#b24c39"/>
+<rect x="235" y="360" width="255" height="80" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="362.5" y="408.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">Inspection</text>
+<line x1="597" y1="245" x2="597" y2="350" stroke="#b24c39" stroke-width="3"/>
+<polygon points="597,350 604.0,336.0 590.0,336.0" fill="#b24c39"/>
+<rect x="515" y="360" width="185" height="80" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="607.5" y="408.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">Stop</text>
+<text x="480" y="530" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="700">Missing score → manual review</text>
+</svg>

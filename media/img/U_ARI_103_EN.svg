@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Reachable counterexample path</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Reachable counterexample path</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="140" cy="270" r="43" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="140" y="278" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">I</text>
+<circle cx="420" cy="270" r="43" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="420" y="278" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">C</text>
+<circle cx="760" cy="160" r="43" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="760" y="168" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">A</text>
+<circle cx="760" cy="410" r="43" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="760" y="418" font-family="Arial, sans-serif" font-size="23" fill="#b24c39" text-anchor="middle" font-weight="700">B</text>
+<line x1="183" y1="270" x2="377" y2="270" stroke="#687586" stroke-width="3"/>
+<polygon points="377,270 363.0,263.0 363.0,277.0" fill="#687586"/>
+<line x1="458" y1="250" x2="720" y2="175" stroke="#257453" stroke-width="3"/>
+<polygon points="720,175 704.6141648748614,172.12318274788728 708.4670451232266,185.5825777488432" fill="#257453"/>
+<line x1="458" y1="290" x2="720" y2="395" stroke="#b24c39" stroke-width="3"/>
+<polygon points="720,395 709.6087598939771,383.29435482090025 704.4007397931064,396.2896049773584" fill="#b24c39"/>
+<path d="M 730 125 Q 450 65 155 226" fill="none" stroke="#687586" stroke-width="3"/>
+<path d="M 790 380 C 920 320 920 490 790 440" fill="none" stroke="#b24c39" stroke-width="3"/>
+<text x="480" y="530" font-family="Arial, sans-serif" font-size="32" fill="#b24c39" text-anchor="middle" font-weight="700">I → C → B</text>
+<text x="480" y="570" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">2 transitions</text>
+</svg>

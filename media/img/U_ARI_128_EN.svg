@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Data coverage and weighted policy evaluation</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Data coverage and weighted policy evaluation</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="480" y="125" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">μ(A)=0.8, μ(B)=0.2; π(A)=π(B)=0.5</text>
+<text x="210" y="190" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">n</text>
+<text x="430" y="190" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">π/μ</text>
+<text x="675" y="190" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">n × w × r</text>
+<text x="80" y="270" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">A</text>
+<rect x="145" y="230" width="130" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="210.0" y="270.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">8</text>
+<rect x="350" y="230" width="160" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="430.0" y="270.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">0.625</text>
+<rect x="580" y="230" width="190" height="65" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="675.0" y="270.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">5</text>
+<text x="80" y="370" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">B</text>
+<rect x="145" y="330" width="130" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="210.0" y="370.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">2</text>
+<rect x="350" y="330" width="160" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="430.0" y="370.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">2.5</text>
+<rect x="580" y="330" width="190" height="65" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="675.0" y="370.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">15</text>
+<text x="480" y="535" font-family="Arial, sans-serif" font-size="32" fill="#243547" text-anchor="middle" font-weight="700">(5 + 15) / 10 = 2</text>
+</svg>

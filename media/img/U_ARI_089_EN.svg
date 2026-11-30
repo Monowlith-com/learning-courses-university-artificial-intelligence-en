@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Independent set and complementary vertex cover</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Independent set and complementary vertex cover</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="140" y="140" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="start" font-weight="700">I = {A,C}</text>
+<line x1="180" y1="200" x2="380" y2="200" stroke="#687586" stroke-width="4"/>
+<line x1="380" y1="200" x2="580" y2="200" stroke="#687586" stroke-width="4"/>
+<line x1="580" y1="200" x2="780" y2="200" stroke="#687586" stroke-width="4"/>
+<circle cx="180" cy="200" r="37" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="180" y="208" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">A</text>
+<circle cx="380" cy="200" r="37" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="380" y="208" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700">B</text>
+<circle cx="580" cy="200" r="37" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="580" y="208" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">C</text>
+<circle cx="780" cy="200" r="37" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="780" y="208" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700">D</text>
+<text x="140" y="350" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="start" font-weight="700">V − I = {B,D}</text>
+<line x1="180" y1="410" x2="380" y2="410" stroke="#23629b" stroke-width="4"/>
+<line x1="380" y1="410" x2="580" y2="410" stroke="#23629b" stroke-width="4"/>
+<line x1="580" y1="410" x2="780" y2="410" stroke="#23629b" stroke-width="4"/>
+<circle cx="180" cy="410" r="37" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="180" y="418" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700">A</text>
+<circle cx="380" cy="410" r="37" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="380" y="418" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">B</text>
+<circle cx="580" cy="410" r="37" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="580" y="418" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700">C</text>
+<circle cx="780" cy="410" r="37" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="780" y="418" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">D</text>
+<text x="480" y="560" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">n = 4; k = 2; n − k = 2</text>
+</svg>

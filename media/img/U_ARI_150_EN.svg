@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Bayesian comparison of two concepts</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Bayesian comparison of two concepts</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="480" y="128" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">P(H1)=0.4; P(H2)=0.6</text>
+<text x="120" y="241" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="400">H1</text>
+<rect x="200" y="205" width="501.8181818181818" height="65" fill="#23629b"/>
+<text x="716.8181818181818" y="247" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="start" font-weight="400">8/11</text>
+<text x="120" y="371" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="400">H2</text>
+<rect x="200" y="335" width="188.18181818181816" height="65" fill="#257453"/>
+<text x="403.18181818181813" y="377" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="start" font-weight="400">3/11</text>
+<text x="480" y="530" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Blue card: P = 3/11</text>
+</svg>

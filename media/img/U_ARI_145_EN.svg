@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Data flow and trust boundaries</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Data flow and trust boundaries</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="55" y="150" width="260" height="85" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="185.0" y="200.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Ticket-ID + text</text>
+<rect x="365" y="150" width="250" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="490.0" y="200.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">Agent</text>
+<line x1="315" y1="192" x2="365" y2="192" stroke="#687586" stroke-width="3"/>
+<polygon points="365,192 351.0,185.0 351.0,199.0" fill="#687586"/>
+<rect x="655" y="150" width="250" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="780.0" y="200.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">Report</text>
+<line x1="615" y1="192" x2="655" y2="192" stroke="#687586" stroke-width="3"/>
+<polygon points="655,192 641.0,185.0 641.0,199.0" fill="#687586"/>
+<rect x="55" y="350" width="260" height="85" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="185.0" y="400.5" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">Identity service</text>
+<line x1="185" y1="235" x2="185" y2="350" stroke="#b24c39" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="370" y="310" font-family="Arial, sans-serif" font-size="23" fill="#b24c39" text-anchor="middle" font-weight="400">Permission</text>
+<text x="600" y="385" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">ε₁ = 0.4, ε₂ = 0.4</text>
+<text x="600" y="440" font-family="Arial, sans-serif" font-size="34" fill="#257453" text-anchor="middle" font-weight="700">ε ≤ 0.8</text>
+<text x="480" y="545" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="400">exp(0.8) ≈ 2.23</text>
+</svg>

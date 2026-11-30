@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Separate map sets and paired tests</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Separate map sets and paired tests</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="60" y="160" width="250" height="100" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="185.0" y="218.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">Development</text>
+<text x="185" y="305" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">10 maps</text>
+<rect x="355" y="160" width="250" height="100" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="218.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Validation</text>
+<text x="480" y="305" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">5 maps</text>
+<rect x="650" y="160" width="250" height="100" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="775.0" y="218.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">Test</text>
+<text x="775" y="305" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">5 maps</text>
+<line x1="775" y1="325" x2="775" y2="400" stroke="#257453" stroke-width="3"/>
+<polygon points="775,400 782.0,386.0 768.0,386.0" fill="#257453"/>
+<rect x="645" y="405" width="260" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="775.0" y="455.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">5 × 20 × 2 = 200</text>
+<text x="350" y="530" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">n = 5 map pairs</text>
+</svg>

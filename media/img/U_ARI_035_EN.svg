@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Time-indexed planning variables</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Time-indexed planning variables</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="180" y="150" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">t=0</text>
+<text x="480" y="150" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">t=1</text>
+<text x="780" y="150" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">t=2</text>
+<rect x="55" y="240" width="250" height="80" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="180.0" y="288.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">L=0, A=0</text>
+<rect x="355" y="240" width="250" height="80" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="288.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">L=1, A=0</text>
+<rect x="655" y="240" width="250" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="780.0" y="288.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">L=1, A=1</text>
+<line x1="305" y1="280" x2="355" y2="280" stroke="#687586" stroke-width="3"/>
+<polygon points="355,280 341.0,273.0 341.0,287.0" fill="#687586"/>
+<line x1="605" y1="280" x2="655" y2="280" stroke="#687586" stroke-width="3"/>
+<polygon points="655,280 641.0,273.0 641.0,287.0" fill="#687586"/>
+<text x="330" y="215" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">T₀</text>
+<text x="630" y="215" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">X₁</text>
+<text x="480" y="420" font-family="Arial, sans-serif" font-size="28" fill="#b24c39" text-anchor="middle" font-weight="700">H=1: UNSAT</text>
+<text x="480" y="490" font-family="Arial, sans-serif" font-size="28" fill="#257453" text-anchor="middle" font-weight="700">H=2: SAT</text>
+</svg>

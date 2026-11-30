@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Ranking and coverage of relevant documents</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Ranking and coverage of relevant documents</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="90" y="173" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">A</text>
+<rect x="145" y="140" width="468.0" height="45" fill="#687586"/>
+<text x="628.0" y="172" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="start" font-weight="400">0.9</text>
+<text x="825" y="172" font-family="Arial, sans-serif" font-size="22" fill="#687586" text-anchor="middle" font-weight="400">irrelevant</text>
+<text x="90" y="263" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">B</text>
+<rect x="145" y="230" width="416.0" height="45" fill="#257453"/>
+<text x="576.0" y="262" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="start" font-weight="400">0.8</text>
+<text x="825" y="262" font-family="Arial, sans-serif" font-size="22" fill="#257453" text-anchor="middle" font-weight="400">relevant</text>
+<text x="90" y="353" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">C</text>
+<rect x="145" y="320" width="364.0" height="45" fill="#257453"/>
+<text x="524.0" y="352" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="start" font-weight="400">0.7</text>
+<text x="825" y="352" font-family="Arial, sans-serif" font-size="22" fill="#257453" text-anchor="middle" font-weight="400">relevant</text>
+<text x="90" y="443" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">D</text>
+<rect x="145" y="410" width="208.0" height="45" fill="#687586"/>
+<text x="368.0" y="442" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="start" font-weight="400">0.4</text>
+<text x="825" y="442" font-family="Arial, sans-serif" font-size="22" fill="#687586" text-anchor="middle" font-weight="400">irrelevant</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">k=2: P=1/2, R=1/2     k=3: P=2/3, R=1</text>
+</svg>

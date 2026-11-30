@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Performance profiles instead of a single rank</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Performance profiles instead of a single rank</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="120" y="192" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Familiar</text>
+<rect x="220" y="160" width="480" height="42" fill="#23629b"/>
+<text x="716" y="189" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">80%</text>
+<rect x="220" y="212" width="570" height="42" fill="#257453"/>
+<text x="806" y="241" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">95%</text>
+<text x="120" y="342" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Novel</text>
+<rect x="220" y="310" width="480" height="42" fill="#23629b"/>
+<text x="716" y="339" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">80%</text>
+<rect x="220" y="362" width="240" height="42" fill="#257453"/>
+<text x="476" y="391" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">40%</text>
+<text x="480" y="515" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Blue: human; green: AI</text>
+<text x="480" y="555" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="700">Macro: 80% / 67.5%</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Release gate combining quality and oversight</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Release gate combining quality and oversight</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="75" y="160" width="240" height="95" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="195.0" y="215.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">Q: 75 %, 4 %</text>
+<line x1="195" y1="255" x2="480" y2="375" stroke="#257453" stroke-width="3"/>
+<polygon points="480,375 469.813503748474,363.11575437321966 464.38070574766016,376.0186496251526" fill="#257453"/>
+<rect x="360" y="160" width="240" height="95" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="215.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">T: 180 ms</text>
+<line x1="480" y1="255" x2="480" y2="375" stroke="#257453" stroke-width="3"/>
+<polygon points="480,375 487.0,361.0 473.0,361.0" fill="#257453"/>
+<rect x="645" y="160" width="240" height="95" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="765.0" y="215.5" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">H: 40 &lt; 50</text>
+<line x1="765" y1="255" x2="480" y2="375" stroke="#b24c39" stroke-width="3"/>
+<polygon points="480,375 495.61929425233984,376.0186496251526 490.186496251526,363.11575437321966" fill="#b24c39"/>
+<rect x="305" y="375" width="350" height="95" rx="8" fill="white" stroke="#243547" stroke-width="3"/>
+<text x="480.0" y="430.5" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">G = Q ∧ T ∧ H</text>
+<text x="480" y="545" font-family="Arial, sans-serif" font-size="32" fill="#b24c39" text-anchor="middle" font-weight="700">No release</text>
+</svg>

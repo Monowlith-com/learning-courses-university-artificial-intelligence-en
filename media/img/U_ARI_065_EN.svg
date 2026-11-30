@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Local filter on a 3×3 sensor field</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Local filter on a 3×3 sensor field</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="167" y="150" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">X</text>
+<rect x="65" y="185" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="97.0" y="225.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">1</text>
+<rect x="133" y="185" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="165.0" y="225.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">2</text>
+<rect x="201" y="185" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="233.0" y="225.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">0</text>
+<rect x="65" y="253" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="97.0" y="293.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">0</text>
+<rect x="133" y="253" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="165.0" y="293.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">1</text>
+<rect x="201" y="253" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="233.0" y="293.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">3</text>
+<rect x="65" y="321" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="97.0" y="361.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">2</text>
+<rect x="133" y="321" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="165.0" y="361.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">0</text>
+<rect x="201" y="321" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="233.0" y="361.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">1</text>
+<text x="468" y="185" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">K</text>
+<rect x="400" y="220" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="432.0" y="260.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">1</text>
+<rect x="468" y="220" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="500.0" y="260.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">0</text>
+<rect x="400" y="288" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="432.0" y="328.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">0</text>
+<rect x="468" y="288" width="64" height="64" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="500.0" y="328.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">-1</text>
+<text x="768" y="185" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">Y</text>
+<rect x="700" y="220" width="64" height="64" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="732.0" y="260.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">0</text>
+<rect x="768" y="220" width="64" height="64" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="800.0" y="260.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">-1</text>
+<rect x="700" y="288" width="64" height="64" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="732.0" y="328.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">0</text>
+<rect x="768" y="288" width="64" height="64" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="800.0" y="328.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">0</text>
+<line x1="285" y1="285" x2="375" y2="285" stroke="#687586" stroke-width="3"/>
+<polygon points="375,285 361.0,278.0 361.0,292.0" fill="#687586"/>
+<line x1="550" y1="285" x2="675" y2="285" stroke="#687586" stroke-width="3"/>
+<polygon points="675,285 661.0,278.0 661.0,292.0" fill="#687586"/>
+<text x="480" y="490" font-family="Arial, sans-serif" font-size="28" fill="#b24c39" text-anchor="middle" font-weight="700">Y₀₁ = 2 − 3 = −1</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">ReLU(Y) = 0</text>
+</svg>

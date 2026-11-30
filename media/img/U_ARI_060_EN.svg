@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Sequential errors and regret against fixed experts</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Sequential errors and regret against fixed experts</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="35" y="120" width="145" height="60" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="107.5" y="158.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">t</text>
+<rect x="183" y="120" width="145" height="60" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="255.5" y="158.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">wA</text>
+<rect x="331" y="120" width="145" height="60" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="403.5" y="158.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">wB</text>
+<rect x="479" y="120" width="145" height="60" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="551.5" y="158.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Forecast</text>
+<rect x="627" y="120" width="145" height="60" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="699.5" y="158.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Truth</text>
+<rect x="775" y="120" width="145" height="60" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="847.5" y="158.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Error</text>
+<rect x="35" y="185" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="107.5" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1</text>
+<rect x="183" y="185" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="255.5" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1</text>
+<rect x="331" y="185" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="403.5" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1</text>
+<rect x="479" y="185" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="551.5" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">A</text>
+<rect x="627" y="185" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="699.5" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">B</text>
+<rect x="775" y="185" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="847.5" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1</text>
+<rect x="35" y="250" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="107.5" y="288.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">2</text>
+<rect x="183" y="250" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="255.5" y="288.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1/2</text>
+<rect x="331" y="250" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="403.5" y="288.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1</text>
+<rect x="479" y="250" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="551.5" y="288.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">B</text>
+<rect x="627" y="250" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="699.5" y="288.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">B</text>
+<rect x="775" y="250" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="847.5" y="288.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">0</text>
+<rect x="35" y="315" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="107.5" y="353.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">3</text>
+<rect x="183" y="315" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="255.5" y="353.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1/4</text>
+<rect x="331" y="315" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="403.5" y="353.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1</text>
+<rect x="479" y="315" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="551.5" y="353.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">B</text>
+<rect x="627" y="315" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="699.5" y="353.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">A</text>
+<rect x="775" y="315" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="847.5" y="353.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1</text>
+<rect x="35" y="380" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="107.5" y="418.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">4</text>
+<rect x="183" y="380" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="255.5" y="418.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1/4</text>
+<rect x="331" y="380" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="403.5" y="418.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">1/2</text>
+<rect x="479" y="380" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="551.5" y="418.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">B</text>
+<rect x="627" y="380" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="699.5" y="418.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">B</text>
+<rect x="775" y="380" width="145" height="60" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="847.5" y="418.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">0</text>
+<text x="480" y="500" font-family="Arial, sans-serif" font-size="29" fill="#257453" text-anchor="middle" font-weight="700">R = 2 − 1 = 1</text>
+<text x="480" y="552" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">wA = 1/8    wB = 1/2</text>
+</svg>

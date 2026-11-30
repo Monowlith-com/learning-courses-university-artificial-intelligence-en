@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Forward process and estimated noise</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Forward process and estimated noise</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="70" y="140" width="230" height="80" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="185.0" y="188.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">x₀ = 2</text>
+<rect x="365" y="140" width="230" height="80" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="480.0" y="188.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">xₜ = 1.9</text>
+<rect x="660" y="140" width="230" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="775.0" y="188.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">x̂₀ = 2.075</text>
+<line x1="300" y1="180" x2="365" y2="180" stroke="#687586" stroke-width="3"/>
+<polygon points="365,180 351.0,173.0 351.0,187.0" fill="#687586"/>
+<line x1="595" y1="180" x2="660" y2="180" stroke="#687586" stroke-width="3"/>
+<polygon points="660,180 646.0,173.0 646.0,187.0" fill="#687586"/>
+<text x="332" y="125" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">+</text>
+<text x="628" y="125" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">−</text>
+<rect x="240" y="340" width="240" height="80" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="360.0" y="388.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">ε = 0.5</text>
+<rect x="560" y="340" width="240" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="680.0" y="388.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">εθ = 0.4</text>
+<line x1="360" y1="340" x2="470" y2="220" stroke="#687586" stroke-width="3"/>
+<polygon points="470,220 455.3797762193519,225.59008556318895 465.69993418216234,235.05023036243182" fill="#687586"/>
+<line x1="680" y1="340" x2="770" y2="220" stroke="#687586" stroke-width="3"/>
+<polygon points="770,220 756.0,227.0 767.2,235.39999999999998" fill="#687586"/>
+<text x="480" y="510" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">xₜ = 0.8 × 2 + 0.6 × 0.5</text>
+<text x="480" y="565" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">MSE = 0.01</text>
+</svg>

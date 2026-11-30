@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Bounds and action selection</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Bounds and action selection</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="105" y="158" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">A₀</text>
+<line x1="160" y1="150" x2="790" y2="150" stroke="#23629b" stroke-width="8"/>
+<circle cx="160" cy="150" r="7" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="160" y="158" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<circle cx="790" cy="150" r="7" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="790" y="158" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<text x="148" y="135" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="end" font-weight="400">2</text>
+<text x="802" y="180" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="start" font-weight="400">5</text>
+<text x="105" y="258" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">B</text>
+<line x1="370" y1="250" x2="580" y2="250" stroke="#687586" stroke-width="8"/>
+<circle cx="370" cy="250" r="7" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="370" y="258" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700"></text>
+<circle cx="580" cy="250" r="7" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="580" y="258" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700"></text>
+<text x="358" y="235" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="end" font-weight="400">3</text>
+<text x="592" y="280" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="start" font-weight="400">4</text>
+<text x="105" y="358" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">A₁</text>
+<line x1="538.0" y1="350" x2="622.0" y2="350" stroke="#23629b" stroke-width="8"/>
+<circle cx="538.0" cy="350" r="7" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="538.0" y="358" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<circle cx="622.0" cy="350" r="7" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="622.0" y="358" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<text x="526.0" y="335" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="end" font-weight="400">3.8</text>
+<text x="634.0" y="380" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="start" font-weight="400">4.2</text>
+<text x="105" y="458" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">A₂</text>
+<line x1="590.5" y1="450" x2="622.0" y2="450" stroke="#257453" stroke-width="8"/>
+<circle cx="590.5" cy="450" r="7" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="590.5" y="458" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700"></text>
+<circle cx="622.0" cy="450" r="7" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="622.0" y="458" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700"></text>
+<text x="578.5" y="435" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="end" font-weight="400">4.05</text>
+<text x="634.0" y="480" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="start" font-weight="400">4.2</text>
+<line x1="580" y1="110" x2="580" y2="495" stroke="#687586" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="480" y="565" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">4.05 &gt; 4</text>
+</svg>

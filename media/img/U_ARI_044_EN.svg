@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Information and utility arcs in a decision network</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Information and utility arcs in a decision network</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="140" cy="200" r="42" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="140" y="208" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">F</text>
+<circle cx="410" cy="200" r="42" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="410" y="208" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">A</text>
+<rect x="350" y="350" width="120" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="410.0" y="398.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">D</text>
+<polygon points="760,255 850,335 760,415 670,335" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="760" y="343" font-family="Arial, sans-serif" font-size="28" fill="#b24c39" text-anchor="middle" font-weight="700">U</text>
+<line x1="182" y1="200" x2="368" y2="200" stroke="#687586" stroke-width="3"/>
+<polygon points="368,200 354.0,193.0 354.0,207.0" fill="#687586"/>
+<line x1="410" y1="242" x2="410" y2="350" stroke="#257453" stroke-width="3"/>
+<polygon points="410,350 417.0,336.0 403.0,336.0" fill="#257453"/>
+<line x1="175" y1="224" x2="670" y2="335" stroke="#687586" stroke-width="3"/>
+<polygon points="670,335 657.8709104094039,325.1063057605718 654.8075908540998,338.76705512881995" fill="#687586"/>
+<line x1="470" y1="390" x2="670" y2="335" stroke="#257453" stroke-width="3"/>
+<polygon points="670,335 654.6450291195997,331.9627530126681 658.3572198818943,345.4616285119211" fill="#257453"/>
+<text x="140" y="135" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">P(F)=0.1</text>
+<text x="410" y="135" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">P(A|F)</text>
+<text x="410" y="475" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="400">A=1 → Maintain</text>
+<text x="410" y="515" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="400">A=0 → Run</text>
+<text x="760" y="475" font-family="Arial, sans-serif" font-size="26" fill="#b24c39" text-anchor="middle" font-weight="700">EVSI = 0.14</text>
+</svg>

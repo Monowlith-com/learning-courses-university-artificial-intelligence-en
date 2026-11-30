@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Failure types and reproducible evidence chain</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Failure types and reproducible evidence chain</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="170" y="160" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Collision</text>
+<rect x="300" y="130" width="480" height="35" fill="#23629b"/>
+<text x="795" y="156" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">12</text>
+<rect x="300" y="176" width="160" height="35" fill="#257453"/>
+<text x="475" y="202" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">4</text>
+<text x="170" y="300" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Timeout</text>
+<rect x="300" y="270" width="280" height="35" fill="#23629b"/>
+<text x="595" y="296" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">7</text>
+<rect x="300" y="316" width="400" height="35" fill="#257453"/>
+<text x="715" y="342" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">10</text>
+<text x="170" y="440" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Other abort</text>
+<rect x="300" y="410" width="120" height="35" fill="#23629b"/>
+<text x="435" y="436" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">3</text>
+<rect x="300" y="456" width="80" height="35" fill="#257453"/>
+<text x="395" y="482" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">2</text>
+<text x="480" y="570" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">A: Blue · B: Green</text>
+</svg>

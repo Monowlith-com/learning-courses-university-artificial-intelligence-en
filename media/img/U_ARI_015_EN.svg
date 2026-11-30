@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Abstraction and lower bound</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Abstraction and lower bound</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="250" y="140" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">(x,y)</text>
+<text x="730" y="140" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">φ(x,y) = x</text>
+<rect x="105" y="188" width="290" height="62" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="250.0" y="227.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(0,0)</text>
+<line x1="395" y1="219" x2="600" y2="250" stroke="#687586" stroke-width="3"/>
+<polygon points="600,250 587.2040146908635,240.98541404343152 585.1107400492633,254.82803667336813" fill="#687586"/>
+<rect x="105" y="275" width="290" height="62" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="250.0" y="314.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(0,1)</text>
+<line x1="395" y1="306" x2="600" y2="250" stroke="#687586" stroke-width="3"/>
+<polygon points="600,250 584.6502190675945,246.9366317023311 588.3394368024216,260.441803767323" fill="#687586"/>
+<rect x="105" y="362" width="290" height="62" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="250.0" y="401.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(1,0)</text>
+<line x1="395" y1="393" x2="600" y2="425" stroke="#687586" stroke-width="3"/>
+<polygon points="600,425 587.2471190328991,415.9245370895499 585.0879010913794,429.75702702741063" fill="#687586"/>
+<rect x="105" y="449" width="290" height="62" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="250.0" y="488.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(1,1)</text>
+<line x1="395" y1="480" x2="600" y2="425" stroke="#687586" stroke-width="3"/>
+<polygon points="600,425 584.6643003161032,421.86690006458025 588.2921002413261,435.3886997858656" fill="#687586"/>
+<rect x="600" y="205" width="260" height="90" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="730.0" y="258.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">x=0: h=0</text>
+<rect x="600" y="380" width="260" height="90" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="730.0" y="433.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">x=1: h=1</text>
+<text x="480" y="560" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">hₓ(1,1)=1 ≤ 2</text>
+</svg>

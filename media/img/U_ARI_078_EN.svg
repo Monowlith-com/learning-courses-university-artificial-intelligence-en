@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Dialogue state with missing and confirmed parameter</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Dialogue state with missing and confirmed parameter</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="35" y="225" width="200" height="90" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="135.0" y="278.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A; ?</text>
+<text x="135" y="360" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">Ask time</text>
+<line x1="235" y1="270" x2="265" y2="270" stroke="#687586" stroke-width="3"/>
+<polygon points="265,270 251.0,263.0 251.0,277.0" fill="#687586"/>
+<rect x="265" y="225" width="200" height="90" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="365.0" y="278.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A; 14:00</text>
+<text x="365" y="360" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">Correction</text>
+<line x1="465" y1="270" x2="495" y2="270" stroke="#687586" stroke-width="3"/>
+<polygon points="495,270 481.0,263.0 481.0,277.0" fill="#687586"/>
+<rect x="495" y="225" width="200" height="90" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="595.0" y="278.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A; 15:00</text>
+<text x="595" y="360" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">Confirmation</text>
+<line x1="695" y1="270" x2="725" y2="270" stroke="#687586" stroke-width="3"/>
+<polygon points="725,270 711.0,263.0 711.0,277.0" fill="#687586"/>
+<rect x="725" y="225" width="200" height="90" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="825.0" y="278.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">A; 15:00</text>
+<text x="825" y="360" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">Availability</text>
+<text x="480" y="490" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">Execute only after successful check</text>
+</svg>

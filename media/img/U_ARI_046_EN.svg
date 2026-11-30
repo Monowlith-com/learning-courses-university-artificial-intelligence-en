@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>States actions and immediate rewards</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">States actions and immediate rewards</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="140" y="145" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">s</text>
+<text x="350" y="145" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">a</text>
+<text x="560" y="145" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">T(G), T(D)</text>
+<text x="785" y="145" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">R</text>
+<text x="140" y="220" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">G</text>
+<text x="350" y="220" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">R</text>
+<rect x="460" y="185" width="200" height="55" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="560.0" y="220.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">0.8, 0.2</text>
+<text x="785" y="220" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">5</text>
+<text x="140" y="300" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">G</text>
+<text x="350" y="300" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">M</text>
+<rect x="460" y="265" width="200" height="55" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="560.0" y="300.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">1, 0</text>
+<text x="785" y="300" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<text x="140" y="380" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">D</text>
+<text x="350" y="380" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">R</text>
+<rect x="460" y="345" width="200" height="55" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="560.0" y="380.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">0, 1</text>
+<text x="785" y="380" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">−1</text>
+<text x="140" y="460" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">D</text>
+<text x="350" y="460" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">M</text>
+<rect x="460" y="425" width="200" height="55" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="560.0" y="460.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">1, 0</text>
+<text x="785" y="460" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">0</text>
+<text x="480" y="540" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">R = Run; M = Maintain; γ = 0.5</text>
+</svg>

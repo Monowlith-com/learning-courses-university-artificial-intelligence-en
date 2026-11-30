@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Weighted test graph with two reachable routes</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Weighted test graph with two reachable routes</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="155" y1="300" x2="440" y2="160" stroke="#687586" stroke-width="3"/>
+<polygon points="440,160 424.3479122723019,159.88977403008664 430.52056658745045,172.45553460021046" fill="#687586"/>
+<text x="297.5" y="210.0" font-family="Arial, sans-serif" font-size="28" fill="#687586" text-anchor="middle" font-weight="700">1</text>
+<line x1="520" y1="160" x2="805" y2="300" stroke="#687586" stroke-width="3"/>
+<polygon points="805,300 795.5205665874505,287.5444653997896 789.347912272302,300.11022596991336" fill="#687586"/>
+<text x="662.5" y="210.0" font-family="Arial, sans-serif" font-size="28" fill="#687586" text-anchor="middle" font-weight="700">5</text>
+<line x1="155" y1="300" x2="440" y2="440" stroke="#257453" stroke-width="3"/>
+<polygon points="440,440 430.52056658745045,427.5444653997896 424.3479122723019,440.11022596991336" fill="#257453"/>
+<text x="297.5" y="350.0" font-family="Arial, sans-serif" font-size="28" fill="#257453" text-anchor="middle" font-weight="700">3</text>
+<line x1="520" y1="440" x2="805" y2="300" stroke="#257453" stroke-width="3"/>
+<polygon points="805,300 789.347912272302,299.88977403008664 795.5205665874505,312.4555346002104" fill="#257453"/>
+<text x="662.5" y="350.0" font-family="Arial, sans-serif" font-size="28" fill="#257453" text-anchor="middle" font-weight="700">1</text>
+<circle cx="115" cy="300" r="40" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="115" y="308" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">S</text>
+<circle cx="480" cy="160" r="40" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="480" y="168" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700">A</text>
+<circle cx="480" cy="440" r="40" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480" y="448" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<circle cx="845" cy="300" r="40" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="845" y="308" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">G</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">S → B → G: 3 + 1 = 4</text>
+</svg>

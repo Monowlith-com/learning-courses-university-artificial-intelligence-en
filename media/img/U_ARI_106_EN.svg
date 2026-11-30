@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Causal attention mask for four positions</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Causal attention mask for four positions</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="500" y="125" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">Key j</text>
+<text x="115" y="300" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">Query i</text>
+<text x="215" y="219" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<text x="300" y="160" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<rect x="257" y="180" width="86" height="62" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="300.0" y="219.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">✓</text>
+<rect x="357" y="180" width="86" height="62" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="400.0" y="219.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">×</text>
+<rect x="457" y="180" width="86" height="62" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="500.0" y="219.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">×</text>
+<rect x="557" y="180" width="86" height="62" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="600.0" y="219.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">×</text>
+<text x="760" y="219" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="400">o = 2</text>
+<text x="215" y="294" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">2</text>
+<text x="400" y="160" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">2</text>
+<rect x="257" y="255" width="86" height="62" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="300.0" y="294.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">✓</text>
+<rect x="357" y="255" width="86" height="62" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="400.0" y="294.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">✓</text>
+<rect x="457" y="255" width="86" height="62" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="500.0" y="294.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">×</text>
+<rect x="557" y="255" width="86" height="62" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="600.0" y="294.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">×</text>
+<text x="760" y="294" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="400">o = 3</text>
+<text x="215" y="369" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">3</text>
+<text x="500" y="160" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">3</text>
+<rect x="257" y="330" width="86" height="62" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="300.0" y="369.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">✓</text>
+<rect x="357" y="330" width="86" height="62" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="400.0" y="369.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">✓</text>
+<rect x="457" y="330" width="86" height="62" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="500.0" y="369.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">✓</text>
+<rect x="557" y="330" width="86" height="62" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="600.0" y="369.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">×</text>
+<text x="760" y="369" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="400">o = 4</text>
+<text x="215" y="444" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">4</text>
+<text x="600" y="160" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">4</text>
+<rect x="257" y="405" width="86" height="62" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="300.0" y="444.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">✓</text>
+<rect x="357" y="405" width="86" height="62" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="400.0" y="444.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">✓</text>
+<rect x="457" y="405" width="86" height="62" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="500.0" y="444.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">✓</text>
+<rect x="557" y="405" width="86" height="62" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="600.0" y="444.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">✓</text>
+<text x="760" y="444" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="400">o = 5</text>
+<text x="480" y="545" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">10 / 16 admissible</text>
+</svg>

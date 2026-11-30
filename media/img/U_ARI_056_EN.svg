@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Training, validation and test errors of two models</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Training, validation and test errors of two models</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="480" y="115" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">Error (%)</text>
+<line x1="100" y1="440" x2="880" y2="440" stroke="#243547" stroke-width="3"/>
+<line x1="100" y1="160" x2="100" y2="440" stroke="#243547" stroke-width="3"/>
+<text x="80" y="447" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">0</text>
+<line x1="100" y1="440" x2="880" y2="440" stroke="#d6dce3" stroke-width="1"/>
+<text x="80" y="387" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">5</text>
+<line x1="100" y1="380" x2="880" y2="380" stroke="#d6dce3" stroke-width="1"/>
+<text x="80" y="327" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">10</text>
+<line x1="100" y1="320" x2="880" y2="320" stroke="#d6dce3" stroke-width="1"/>
+<text x="80" y="267" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">15</text>
+<line x1="100" y1="260" x2="880" y2="260" stroke="#d6dce3" stroke-width="1"/>
+<text x="80" y="207" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">20</text>
+<line x1="100" y1="200" x2="880" y2="200" stroke="#d6dce3" stroke-width="1"/>
+<text x="240" y="480" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Training</text>
+<rect x="180" y="380" width="52" height="60" fill="#23629b"/>
+<text x="206" y="370" font-family="Arial, sans-serif" font-size="22" fill="#23629b" text-anchor="middle" font-weight="700">5</text>
+<rect x="245" y="440" width="52" height="0" fill="#b24c39"/>
+<text x="271" y="430" font-family="Arial, sans-serif" font-size="22" fill="#b24c39" text-anchor="middle" font-weight="700">0</text>
+<text x="515" y="480" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Validation</text>
+<rect x="455" y="296" width="52" height="144" fill="#23629b"/>
+<text x="481" y="286" font-family="Arial, sans-serif" font-size="22" fill="#23629b" text-anchor="middle" font-weight="700">12</text>
+<rect x="520" y="200" width="52" height="240" fill="#b24c39"/>
+<text x="546" y="190" font-family="Arial, sans-serif" font-size="22" fill="#b24c39" text-anchor="middle" font-weight="700">20</text>
+<text x="790" y="480" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Test</text>
+<rect x="730" y="272" width="52" height="168" fill="#23629b"/>
+<text x="756" y="262" font-family="Arial, sans-serif" font-size="22" fill="#23629b" text-anchor="middle" font-weight="700">14</text>
+<text x="820" y="414" font-family="Arial, sans-serif" font-size="26" fill="#687586" text-anchor="middle" font-weight="400">?</text>
+<text x="345" y="548" font-family="Arial, sans-serif" font-size="25" fill="#23629b" text-anchor="middle" font-weight="700">Model A</text>
+<text x="615" y="548" font-family="Arial, sans-serif" font-size="25" fill="#b24c39" text-anchor="middle" font-weight="700">Model B</text>
+</svg>

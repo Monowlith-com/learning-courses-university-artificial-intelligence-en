@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Calibration curve with two forecast groups</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Calibration curve with two forecast groups</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="210.0" y1="490" x2="210.0" y2="150" stroke="#dfe4e9" stroke-width="1"/>
+<line x1="210" y1="490.0" x2="550" y2="490.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="210.0" y="520" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.0</text>
+<text x="190" y="496.0" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">0.0</text>
+<line x1="278.0" y1="490" x2="278.0" y2="150" stroke="#dfe4e9" stroke-width="1"/>
+<line x1="210" y1="422.0" x2="550" y2="422.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="278.0" y="520" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.2</text>
+<text x="190" y="428.0" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">0.2</text>
+<line x1="346.0" y1="490" x2="346.0" y2="150" stroke="#dfe4e9" stroke-width="1"/>
+<line x1="210" y1="354.0" x2="550" y2="354.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="346.0" y="520" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.4</text>
+<text x="190" y="360.0" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">0.4</text>
+<line x1="414.0" y1="490" x2="414.0" y2="150" stroke="#dfe4e9" stroke-width="1"/>
+<line x1="210" y1="286.0" x2="550" y2="286.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="414.0" y="520" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.6</text>
+<text x="190" y="292.0" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">0.6</text>
+<line x1="482.0" y1="490" x2="482.0" y2="150" stroke="#dfe4e9" stroke-width="1"/>
+<line x1="210" y1="218.0" x2="550" y2="218.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="482.0" y="520" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">0.8</text>
+<text x="190" y="224.0" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">0.8</text>
+<line x1="550.0" y1="490" x2="550.0" y2="150" stroke="#dfe4e9" stroke-width="1"/>
+<line x1="210" y1="150.0" x2="550" y2="150.0" stroke="#dfe4e9" stroke-width="1"/>
+<text x="550.0" y="520" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="middle" font-weight="400">1.0</text>
+<text x="190" y="156.0" font-family="Arial, sans-serif" font-size="19" fill="#243547" text-anchor="end" font-weight="400">1.0</text>
+<line x1="210" y1="490" x2="550" y2="490" stroke="#243547" stroke-width="3"/>
+<line x1="210" y1="490" x2="210" y2="150" stroke="#243547" stroke-width="3"/>
+<line x1="210" y1="490" x2="550" y2="150" stroke="#687586" stroke-width="3" stroke-dasharray="8 5"/>
+<circle cx="278.0" cy="422.0" r="9" fill="#23629b"/>
+<circle cx="482.0" cy="286.0" r="9" fill="#23629b"/>
+<line x1="482.0" y1="286.0" x2="482.0" y2="218.0" stroke="#b24c39" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="380.0" y="555" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Forecast</text>
+<text x="200" y="115" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Rate</text>
+<text x="750" y="250" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="400">(0.2, 0.2)</text>
+<text x="750" y="300" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="400">(0.8, 0.6)</text>
+<text x="750" y="405" font-family="Arial, sans-serif" font-size="27" fill="#257453" text-anchor="middle" font-weight="700">BS = 0.22</text>
+</svg>

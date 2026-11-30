@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Expected error costs of an inspection agent</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Expected error costs of an inspection agent</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="95" y="205" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">A</text>
+<rect x="160" y="170" width="400" height="65" fill="#b24c39"/>
+<rect x="560" y="170" width="180" height="65" fill="#23629b"/>
+<text x="360" y="212" font-family="Arial, sans-serif" font-size="25" fill="white" text-anchor="middle" font-weight="400">200</text>
+<text x="650" y="212" font-family="Arial, sans-serif" font-size="25" fill="white" text-anchor="middle" font-weight="400">90</text>
+<text x="800" y="212" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">290</text>
+<text x="95" y="360" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">B</text>
+<rect x="160" y="325" width="200" height="65" fill="#b24c39"/>
+<rect x="360" y="325" width="360" height="65" fill="#23629b"/>
+<text x="260" y="367" font-family="Arial, sans-serif" font-size="25" fill="white" text-anchor="middle" font-weight="400">100</text>
+<text x="540" y="367" font-family="Arial, sans-serif" font-size="25" fill="white" text-anchor="middle" font-weight="400">180</text>
+<text x="800" y="367" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">280</text>
+<text x="480" y="490" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">Red: missed defects · Blue: unnecessary inspection</text>
+<text x="480" y="545" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">290 &gt; 280</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Two-step option and discounted return</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Two-step option and discounted return</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="135" cy="240" r="40" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="135" y="248" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">s₀</text>
+<circle cx="480" cy="240" r="40" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480" y="248" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">s₁</text>
+<circle cx="825" cy="240" r="40" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="825" y="248" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">s₂</text>
+<line x1="175" y1="240" x2="440" y2="240" stroke="#687586" stroke-width="3"/>
+<polygon points="440,240 426.0,233.0 426.0,247.0" fill="#687586"/>
+<line x1="520" y1="240" x2="785" y2="240" stroke="#687586" stroke-width="3"/>
+<polygon points="785,240 771.0,233.0 771.0,247.0" fill="#687586"/>
+<text x="310" y="205" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">r₁ = 1</text>
+<text x="655" y="205" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">r₂ = 3</text>
+<text x="825" y="315" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">V = 5</text>
+<text x="480" y="400" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">1 + 0.9 × 3 + 0.9² × 5</text>
+<text x="480" y="470" font-family="Arial, sans-serif" font-size="32" fill="#257453" text-anchor="middle" font-weight="700">3.7 + 4.05 = 7.75</text>
+</svg>

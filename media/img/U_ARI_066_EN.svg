@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Recurrent state over three time steps</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Recurrent state over three time steps</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="120" y="135" width="140" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="190.0" y="178.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">x1 = 2</text>
+<rect x="95" y="335" width="190" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="190.0" y="383.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">h1 = 2</text>
+<line x1="190" y1="205" x2="190" y2="335" stroke="#687586" stroke-width="3"/>
+<polygon points="190,335 197.0,321.0 183.0,321.0" fill="#687586"/>
+<line x1="285" y1="375" x2="385" y2="375" stroke="#687586" stroke-width="3"/>
+<polygon points="385,375 371.0,368.0 371.0,382.0" fill="#687586"/>
+<text x="335" y="350" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="middle" font-weight="400">×0.5</text>
+<rect x="410" y="135" width="140" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="178.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">x2 = 0</text>
+<rect x="385" y="335" width="190" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="383.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">h2 = 1</text>
+<line x1="480" y1="205" x2="480" y2="335" stroke="#687586" stroke-width="3"/>
+<polygon points="480,335 487.0,321.0 473.0,321.0" fill="#687586"/>
+<line x1="575" y1="375" x2="675" y2="375" stroke="#687586" stroke-width="3"/>
+<polygon points="675,375 661.0,368.0 661.0,382.0" fill="#687586"/>
+<text x="625" y="350" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="middle" font-weight="400">×0.5</text>
+<rect x="700" y="135" width="140" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="770.0" y="178.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">x3 = 1</text>
+<rect x="675" y="335" width="190" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="770.0" y="383.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">h3 = 1.5</text>
+<line x1="770" y1="205" x2="770" y2="335" stroke="#687586" stroke-width="3"/>
+<polygon points="770,335 777.0,321.0 763.0,321.0" fill="#687586"/>
+<text x="480" y="490" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">h₀ = 0     hₜ = 0.5hₜ₋₁ + xₜ</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="28" fill="#b24c39" text-anchor="middle" font-weight="700">∂h₃/∂h₁ = 0.25</text>
+</svg>

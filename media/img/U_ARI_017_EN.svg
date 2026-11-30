@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Acceptance probability at three temperatures</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Acceptance probability at three temperatures</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="130" y="207" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">T = 4</text>
+<rect x="230" y="180" width="351.78778263332737" height="42" fill="#23629b"/>
+<text x="601.7877826333274" y="210" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="start" font-weight="400">0.606531</text>
+<text x="130" y="317" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">T = 1</text>
+<rect x="230" y="290" width="78.49446427723537" height="42" fill="#23629b"/>
+<text x="328.49446427723535" y="320" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="start" font-weight="400">0.135335</text>
+<text x="130" y="427" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">T = 0.25</text>
+<rect x="230" y="400" width="0.19456832418345688" height="42" fill="#23629b"/>
+<text x="250.19456832418345" y="430" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="start" font-weight="400">0.000335</text>
+<line x1="346" y1="130" x2="346" y2="510" stroke="#b24c39" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="346" y="120" font-family="Arial, sans-serif" font-size="23" fill="#b24c39" text-anchor="middle" font-weight="400">u = 0.2</text>
+<text x="480" y="555" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">p = exp(−2/T)</text>
+</svg>

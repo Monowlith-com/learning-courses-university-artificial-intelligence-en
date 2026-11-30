@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Value of an additional observation</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Value of an additional observation</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="330" y="125" width="300" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="168.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">−1</text>
+<line x1="410" y1="195" x2="230" y2="300" stroke="#687586" stroke-width="3"/>
+<polygon points="230,300 245.6200017912467,298.9922579489518 238.56580743390947,286.89935333637374" fill="#687586"/>
+<line x1="550" y1="195" x2="730" y2="300" stroke="#687586" stroke-width="3"/>
+<polygon points="730,300 721.4341925660905,286.89935333637374 714.3799982087534,298.9922579489518" fill="#687586"/>
+<text x="265" y="240" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">0.7</text>
+<text x="695" y="240" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">0.3</text>
+<rect x="105" y="300" width="250" height="85" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="230.0" y="350.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">G: +5</text>
+<rect x="605" y="300" width="250" height="85" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="730.0" y="350.5" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">D: 0</text>
+<text x="480" y="470" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">−1 + 0.7 × 5 + 0.3 × 0 = 2.5</text>
+<text x="480" y="530" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">Immediate: 0.5</text>
+</svg>

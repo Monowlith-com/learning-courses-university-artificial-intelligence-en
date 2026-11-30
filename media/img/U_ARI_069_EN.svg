@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Returns from two completed episodes</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Returns from two completed episodes</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="110" cy="190" r="35" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="110" y="198" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">S</text>
+<circle cx="360" cy="190" r="35" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="360" y="198" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">B</text>
+<circle cx="620" cy="190" r="35" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="620" y="198" font-family="Arial, sans-serif" font-size="23" fill="#b24c39" text-anchor="middle" font-weight="700">T</text>
+<line x1="145" y1="190" x2="325" y2="190" stroke="#687586" stroke-width="3"/>
+<polygon points="325,190 311.0,183.0 311.0,197.0" fill="#687586"/>
+<line x1="395" y1="190" x2="585" y2="190" stroke="#687586" stroke-width="3"/>
+<polygon points="585,190 571.0,183.0 571.0,197.0" fill="#687586"/>
+<text x="235" y="166" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">r = 2</text>
+<text x="490" y="166" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">r = 4</text>
+<rect x="720" y="155" width="180" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="810.0" y="198.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">G = 4</text>
+<circle cx="110" cy="355" r="35" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="110" y="363" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">S</text>
+<circle cx="360" cy="355" r="35" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="360" y="363" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">B</text>
+<circle cx="620" cy="355" r="35" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="620" y="363" font-family="Arial, sans-serif" font-size="23" fill="#b24c39" text-anchor="middle" font-weight="700">T</text>
+<line x1="145" y1="355" x2="325" y2="355" stroke="#687586" stroke-width="3"/>
+<polygon points="325,355 311.0,348.0 311.0,362.0" fill="#687586"/>
+<line x1="395" y1="355" x2="585" y2="355" stroke="#687586" stroke-width="3"/>
+<polygon points="585,355 571.0,348.0 571.0,362.0" fill="#687586"/>
+<text x="235" y="331" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">r = 0</text>
+<text x="490" y="331" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">r = 2</text>
+<rect x="720" y="320" width="180" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="810.0" y="363.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">G = 1</text>
+<text x="480" y="530" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">γ = 0.5     V(S) = (4 + 1) / 2 = 2.5</text>
+</svg>

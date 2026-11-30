@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Policy evaluation and improvement</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Policy evaluation and improvement</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="90" y="150" width="340" height="90" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="260.0" y="203.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">π₀ = (M, M)</text>
+<rect x="530" y="150" width="340" height="90" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="700.0" y="203.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">V = (2, 1)</text>
+<line x1="430" y1="195" x2="530" y2="195" stroke="#687586" stroke-width="3"/>
+<polygon points="530,195 516.0,188.0 516.0,202.0" fill="#687586"/>
+<rect x="90" y="340" width="340" height="90" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="260.0" y="393.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">π₁ = (R, M)</text>
+<rect x="530" y="340" width="340" height="90" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="700.0" y="393.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">V = (100/11, 50/11)</text>
+<line x1="430" y1="385" x2="530" y2="385" stroke="#687586" stroke-width="3"/>
+<polygon points="530,385 516.0,378.0 516.0,392.0" fill="#687586"/>
+<line x1="700" y1="240" x2="260" y2="340" stroke="#687586" stroke-width="3"/>
+<polygon points="260,340 275.2032077062032,343.72323454029464 272.1005122559577,330.07137455921423" fill="#687586"/>
+<text x="480" y="285" font-family="Arial, sans-serif" font-size="25" fill="#257453" text-anchor="middle" font-weight="700">5.9 &gt; 2</text>
+<text x="480" y="490" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">61/11 &lt; 100/11; 14/11 &lt; 50/11</text>
+<text x="480" y="545" font-family="Arial, sans-serif" font-size="30" fill="#257453" text-anchor="middle" font-weight="700">π* = π₁</text>
+</svg>

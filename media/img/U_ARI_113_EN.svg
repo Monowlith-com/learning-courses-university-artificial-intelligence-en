@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Discriminator under unequal mode coverage</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Discriminator under unequal mode coverage</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="90" y="215" font-family="Arial, sans-serif" font-size="32" fill="#243547" text-anchor="middle" font-weight="700">A</text>
+<rect x="155" y="165" width="250.0" height="38" fill="#23629b"/>
+<text x="415.0" y="192" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">0.5</text>
+<rect x="155" y="220" width="450.0" height="38" fill="#b24c39"/>
+<text x="615.0" y="247" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">0.9</text>
+<text x="805" y="215" font-family="Arial, sans-serif" font-size="26" fill="#257453" text-anchor="middle" font-weight="400">D*=0.3571</text>
+<text x="90" y="400" font-family="Arial, sans-serif" font-size="32" fill="#243547" text-anchor="middle" font-weight="700">B</text>
+<rect x="155" y="350" width="250.0" height="38" fill="#23629b"/>
+<text x="415.0" y="377" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">0.5</text>
+<rect x="155" y="405" width="50.0" height="38" fill="#b24c39"/>
+<text x="215.0" y="432" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="start" font-weight="400">0.1</text>
+<text x="805" y="400" font-family="Arial, sans-serif" font-size="26" fill="#257453" text-anchor="middle" font-weight="400">D*=0.8333</text>
+<text x="480" y="560" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">Blue: data · Red: generator</text>
+</svg>

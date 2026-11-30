@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>State transitions under continued operation</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">State transitions under continued operation</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="260" cy="295" r="55" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="260" y="303" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">G</text>
+<circle cx="700" cy="295" r="55" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="700" y="303" font-family="Arial, sans-serif" font-size="23" fill="#b24c39" text-anchor="middle" font-weight="700">D</text>
+<line x1="315" y1="295" x2="645" y2="295" stroke="#687586" stroke-width="3"/>
+<polygon points="645,295 631.0,288.0 631.0,302.0" fill="#687586"/>
+<text x="480" y="270" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="700">0.2</text>
+<path d="M 225 252 C 115 95 405 95 295 252" stroke="#257453" stroke-width="3" fill="none"/>
+<line x1="308" y1="229" x2="295" y2="252" stroke="#257453" stroke-width="3"/>
+<polygon points="295,252 307.9827414643916,243.25652105459343 295.7948617223097,236.36771946124279" fill="#257453"/>
+<text x="260" y="140" font-family="Arial, sans-serif" font-size="25" fill="#257453" text-anchor="middle" font-weight="700">0.8</text>
+<path d="M 665 252 C 555 95 845 95 735 252" stroke="#b24c39" stroke-width="3" fill="none"/>
+<line x1="748" y1="229" x2="735" y2="252" stroke="#b24c39" stroke-width="3"/>
+<polygon points="735,252 747.9827414643916,243.25652105459343 735.7948617223097,236.36771946124279" fill="#b24c39"/>
+<text x="700" y="140" font-family="Arial, sans-serif" font-size="25" fill="#b24c39" text-anchor="middle" font-weight="700">1.0</text>
+<text x="480" y="445" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="400">μ₀ = (1, 0) → μ₁ = (0.8, 0.2)</text>
+<text x="480" y="500" font-family="Arial, sans-serif" font-size="29" fill="#257453" text-anchor="middle" font-weight="700">μ₂ = (0.64, 0.36)</text>
+</svg>

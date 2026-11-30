@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Latency budget and capacity limit</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Latency budget and capacity limit</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="130" y="229" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Original</text>
+<rect x="230" y="195" width="48.0" height="65" fill="#687586"/>
+<text x="254.0" y="237" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="400">15</text>
+<rect x="278.0" y="195" width="304.0" height="65" fill="#23629b"/>
+<text x="430.0" y="237" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="400">95</text>
+<rect x="582.0" y="195" width="128.0" height="65" fill="#257453"/>
+<text x="646.0" y="237" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="400">40</text>
+<rect x="710.0" y="195" width="64.0" height="65" fill="#b24c39"/>
+<text x="742.0" y="237" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="400">20</text>
+<rect x="774.0" y="195" width="96.0" height="65" fill="#dedede"/>
+<text x="822.0" y="237" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">30</text>
+<text x="130" y="379" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">Small</text>
+<rect x="230" y="345" width="48.0" height="65" fill="#687586"/>
+<text x="254.0" y="387" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="400">15</text>
+<rect x="278.0" y="345" width="176.0" height="65" fill="#23629b"/>
+<text x="366.0" y="387" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="400">55</text>
+<rect x="454.0" y="345" width="128.0" height="65" fill="#257453"/>
+<text x="518.0" y="387" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="400">40</text>
+<rect x="582.0" y="345" width="64.0" height="65" fill="#b24c39"/>
+<text x="614.0" y="387" font-family="Arial, sans-serif" font-size="20" fill="white" text-anchor="middle" font-weight="400">20</text>
+<rect x="646.0" y="345" width="224.0" height="65" fill="#dedede"/>
+<text x="758.0" y="387" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">70</text>
+<text x="480" y="520" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">200 ms</text>
+<text x="480" y="565" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">Light gray: remaining budget</text>
+</svg>

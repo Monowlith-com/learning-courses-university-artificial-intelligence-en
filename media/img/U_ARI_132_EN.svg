@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Symbolic plan with geometric feedback</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Symbolic plan with geometric feedback</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="330" y="120" width="300" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="163.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Start</text>
+<rect x="85" y="275" width="330" height="70" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="250.0" y="318.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">A: 2 + 2 = 4</text>
+<rect x="545" y="275" width="330" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="710.0" y="318.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B: 3 + 3 = 6</text>
+<line x1="420" y1="190" x2="250" y2="275" stroke="#687586" stroke-width="3"/>
+<polygon points="250,275 265.6524758424985,275.0 259.39148550549913,262.47801932600123" fill="#687586"/>
+<line x1="540" y1="190" x2="710" y2="275" stroke="#687586" stroke-width="3"/>
+<polygon points="710,275 700.6085144945009,262.47801932600123 694.3475241575015,275.0" fill="#687586"/>
+<text x="250" y="390" font-family="Arial, sans-serif" font-size="25" fill="#b24c39" text-anchor="middle" font-weight="400">No feasible grasp</text>
+<text x="710" y="390" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="400">Geometrically feasible</text>
+<rect x="545" y="455" width="330" height="65" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="710.0" y="495.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B: 6</text>
+<line x1="710" y1="405" x2="710" y2="455" stroke="#687586" stroke-width="3"/>
+<polygon points="710,455 717.0,441.0 703.0,441.0" fill="#687586"/>
+</svg>

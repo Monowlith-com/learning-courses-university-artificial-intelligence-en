@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Confounding and intervention</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Confounding and intervention</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="480" cy="150" r="36" fill="white" stroke="#243547" stroke-width="3"/>
+<text x="480" y="158" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="700">Z</text>
+<circle cx="260" cy="315" r="36" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="260" y="323" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">X</text>
+<circle cx="700" cy="315" r="36" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="700" y="323" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">Y</text>
+<line x1="450" y1="177" x2="292" y2="290" stroke="#687586" stroke-width="3"/>
+<polygon points="292,290 307.4594722627857,287.54954752011787 299.3153213737657,276.1621507018422" fill="#687586"/>
+<line x1="510" y1="177" x2="668" y2="290" stroke="#687586" stroke-width="3"/>
+<polygon points="668,290 660.6846786262344,276.1621507018422 652.5405277372143,287.54954752011787" fill="#687586"/>
+<line x1="297" y1="315" x2="663" y2="315" stroke="#23629b" stroke-width="3"/>
+<polygon points="663,315 649.0,308.0 649.0,322.0" fill="#23629b"/>
+<text x="480" y="410" font-family="Arial, sans-serif" font-size="28" fill="#b24c39" text-anchor="middle" font-weight="400">Observed: 25% / 16%</text>
+<text x="480" y="465" font-family="Arial, sans-serif" font-size="28" fill="#257453" text-anchor="middle" font-weight="400">Adjusted: 17.5% / 25%</text>
+<text x="480" y="535" font-family="Arial, sans-serif" font-size="32" fill="#243547" text-anchor="middle" font-weight="700">Δ = −7.5 pp</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Fact layers and mutex relation</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Fact layers and mutex relation</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="100" y="135" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="700">P₀</text>
+<text x="295" y="135" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="700">A₀</text>
+<text x="480" y="135" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="700">P₁</text>
+<text x="680" y="135" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="700">A₁</text>
+<text x="860" y="135" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="700">P₂</text>
+<circle cx="100" cy="290" r="28" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="100" y="298" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">S</text>
+<rect x="220" y="170" width="150" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="295.0" y="210.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">keepS</text>
+<rect x="220" y="350" width="150" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="295.0" y="390.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">transport</text>
+<circle cx="480" cy="200" r="28" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480" y="208" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">S</text>
+<circle cx="480" cy="380" r="28" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480" y="388" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">L</text>
+<rect x="605" y="350" width="150" height="65" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="680.0" y="390.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">analyse</text>
+<circle cx="860" cy="380" r="28" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="860" y="388" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">A</text>
+<line x1="128" y1="280" x2="220" y2="202" stroke="#687586" stroke-width="3"/>
+<polygon points="220,202 204.7946057500143,205.71429477862245 213.84819927290656,216.39289226716204" fill="#687586"/>
+<line x1="128" y1="300" x2="220" y2="382" stroke="#687586" stroke-width="3"/>
+<polygon points="220,382 214.20640786982102,367.4592197517077 204.89122052325877,377.9104055551678" fill="#687586"/>
+<line x1="370" y1="202" x2="452" y2="200" stroke="#687586" stroke-width="3"/>
+<polygon points="452,200 437.83348138381433,193.34344305986457 438.1748432781803,207.33928072886727" fill="#687586"/>
+<line x1="370" y1="382" x2="452" y2="380" stroke="#687586" stroke-width="3"/>
+<polygon points="452,380 437.83348138381433,373.34344305986457 438.1748432781803,387.3392807288673" fill="#687586"/>
+<line x1="508" y1="380" x2="605" y2="380" stroke="#687586" stroke-width="3"/>
+<polygon points="605,380 591.0,373.0 591.0,387.0" fill="#687586"/>
+<line x1="755" y1="380" x2="832" y2="380" stroke="#257453" stroke-width="3"/>
+<polygon points="832,380 818.0,373.0 818.0,387.0" fill="#257453"/>
+<line x1="295" y1="235" x2="295" y2="350" stroke="#b24c39" stroke-width="4" stroke-dasharray="8 6"/>
+<line x1="480" y1="228" x2="480" y2="352" stroke="#b24c39" stroke-width="4" stroke-dasharray="8 6"/>
+<text x="480" y="520" font-family="Arial, sans-serif" font-size="27" fill="#b24c39" text-anchor="middle" font-weight="700">- - -  Mutex</text>
+</svg>

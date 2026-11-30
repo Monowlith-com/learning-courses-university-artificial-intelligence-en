@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Search frontier as FIFO or LIFO</title>
+<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L9,3 L0,6 z" fill="#536477"/></marker></defs>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="32" fill="#243547" text-anchor="middle" font-weight="bold">Search frontier as FIFO or LIFO</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="3"/>
+<line x1="448.56488272746316" y1="157.54518173350894" x2="299.0547103785816" y2="240.99271978869865" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="511.43511727253684" y1="157.54518173350894" x2="660.9452896214184" y2="240.99271978869865" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="240.58191630160962" y1="286.45292400658957" x2="171.45292400658957" y2="361.342665659528" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="289.4180836983904" y1="286.45292400658957" x2="358.54707599341043" y2="361.342665659528" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="695.0" y1="296.0" x2="695.0" y2="351.0" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<line x1="145.0" y1="426.0" x2="145.0" y2="471.0" stroke="#687586" stroke-width="3" marker-end="url(#arr)"/>
+<circle cx="480" cy="140" r="35" fill="#fff" stroke="#243547" stroke-width="3"/>
+<text x="480" y="148" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="bold">S</text>
+<circle cx="265" cy="260" r="35" fill="#fff" stroke="#243547" stroke-width="3"/>
+<text x="265" y="268" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="695" cy="260" r="35" fill="#fff" stroke="#243547" stroke-width="3"/>
+<text x="695" y="268" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="145" cy="390" r="35" fill="#fff" stroke="#243547" stroke-width="3"/>
+<text x="145" y="398" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="385" cy="390" r="35" fill="#fff" stroke="#243547" stroke-width="3"/>
+<text x="385" y="398" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="bold">D</text>
+<circle cx="695" cy="390" r="35" fill="#fff" stroke="#257453" stroke-width="3"/>
+<text x="695" y="398" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="bold">G</text>
+<circle cx="145" cy="510" r="35" fill="#fff" stroke="#243547" stroke-width="3"/>
+<text x="145" y="518" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="bold">E</text>
+<text x="690" y="480" font-family="Arial, sans-serif" font-size="20" fill="#23629b" text-anchor="middle" font-weight="normal">BFS: S A B C D G</text>
+<text x="690" y="520" font-family="Arial, sans-serif" font-size="20" fill="#257453" text-anchor="middle" font-weight="normal">DFS: S A C E D B G</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Cosine similarity of three symbol vectors</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Cosine similarity of three symbol vectors</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="140" y1="425" x2="810" y2="425" stroke="#243547" stroke-width="3"/>
+<line x1="420" y1="475" x2="420" y2="105" stroke="#243547" stroke-width="3"/>
+<text x="825" y="448" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">x</text>
+<text x="395" y="105" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">y</text>
+<line x1="420" y1="425" x2="500" y2="425" stroke="#23629b" stroke-width="3"/>
+<polygon points="500,425 486.0,418.0 486.0,432.0" fill="#23629b"/>
+<text x="515" y="405" font-family="Arial, sans-serif" font-size="25" fill="#23629b" text-anchor="middle" font-weight="700">A</text>
+<line x1="420" y1="425" x2="660" y2="145" stroke="#257453" stroke-width="3"/>
+<polygon points="660,145 645.5741245550594,151.07405281892235 656.2037169881735,160.18513204730593" fill="#257453"/>
+<text x="675" y="125" font-family="Arial, sans-serif" font-size="25" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<line x1="420" y1="425" x2="340" y2="425" stroke="#b24c39" stroke-width="3"/>
+<polygon points="340,425 354.0,432.0 354.0,418.0" fill="#b24c39"/>
+<text x="355" y="405" font-family="Arial, sans-serif" font-size="25" fill="#b24c39" text-anchor="middle" font-weight="700">C</text>
+<text x="480" y="510" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">cos(A,B)=0.6     cos(A,C)=−1</text>
+<text x="480" y="555" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="400">cos(B,C)=−0.6</text>
+</svg>

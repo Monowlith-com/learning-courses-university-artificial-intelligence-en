@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Equal selection rates with different true positive rates</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="700">Equal selection rates with different true positive rates</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="200" y="525" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">Selection</text>
+<line x1="110" y1="480" x2="300" y2="480" stroke="#687586" stroke-width="3"/>
+<rect x="125" y="305.0" width="65" height="175.0" fill="#23629b"/>
+<text x="157" y="290.0" font-family="Arial, sans-serif" font-size="22" fill="#23629b" text-anchor="middle" font-weight="400">50%</text>
+<rect x="215" y="305.0" width="65" height="175.0" fill="#257453"/>
+<text x="247" y="290.0" font-family="Arial, sans-serif" font-size="22" fill="#257453" text-anchor="middle" font-weight="400">50%</text>
+<text x="460" y="525" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">TPR</text>
+<line x1="370" y1="480" x2="560" y2="480" stroke="#687586" stroke-width="3"/>
+<rect x="385" y="200.0" width="65" height="280.0" fill="#23629b"/>
+<text x="417" y="185.0" font-family="Arial, sans-serif" font-size="22" fill="#23629b" text-anchor="middle" font-weight="400">80%</text>
+<rect x="475" y="270.0" width="65" height="210.0" fill="#257453"/>
+<text x="507" y="255.0" font-family="Arial, sans-serif" font-size="22" fill="#257453" text-anchor="middle" font-weight="400">60%</text>
+<text x="720" y="525" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">FPR</text>
+<line x1="630" y1="480" x2="820" y2="480" stroke="#687586" stroke-width="3"/>
+<rect x="645" y="410.0" width="65" height="70.0" fill="#23629b"/>
+<text x="677" y="395.0" font-family="Arial, sans-serif" font-size="22" fill="#23629b" text-anchor="middle" font-weight="400">20%</text>
+<rect x="735" y="340.0" width="65" height="140.0" fill="#257453"/>
+<text x="767" y="325.0" font-family="Arial, sans-serif" font-size="22" fill="#257453" text-anchor="middle" font-weight="400">40%</text>
+<text x="480" y="115" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">A = blue · B = green</text>
+</svg>

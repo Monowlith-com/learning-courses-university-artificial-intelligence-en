@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>UCT selection with visit counts</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">UCT selection with visit counts</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="480" cy="155" r="40" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="480" y="163" font-family="Arial, sans-serif" font-size="23" fill="#687586" text-anchor="middle" font-weight="700">20</text>
+<line x1="450" y1="185" x2="270" y2="300" stroke="#687586" stroke-width="3"/>
+<polygon points="270,300 285.5664725770854,298.36142393925417 278.02902269765457,286.5636763018842" fill="#687586"/>
+<line x1="510" y1="185" x2="690" y2="300" stroke="#687586" stroke-width="3"/>
+<polygon points="690,300 681.9709773023454,286.5636763018842 674.4335274229146,298.36142393925417" fill="#687586"/>
+<rect x="120" y="300" width="300" height="90" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="270.0" y="353.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">A: n=16, Q=0.7</text>
+<rect x="540" y="300" width="300" height="90" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="690.0" y="353.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B: n=4, Q=0.5</text>
+<text x="270" y="435" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">UCT = 0.9164</text>
+<text x="690" y="435" font-family="Arial, sans-serif" font-size="25" fill="#257453" text-anchor="middle" font-weight="700">UCT = 0.9327</text>
+<text x="690" y="510" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">n=5, Q=0.6</text>
+<text x="480" y="570" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">c = 0.5</text>
+</svg>

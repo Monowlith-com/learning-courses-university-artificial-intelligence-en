@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Common cause and conditional independence</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Common cause and conditional independence</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<circle cx="480" cy="185" r="45" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480" y="193" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700">H</text>
+<circle cx="270" cy="385" r="45" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="270" y="393" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">A</text>
+<circle cx="690" cy="385" r="45" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="690" y="393" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">B</text>
+<line x1="448" y1="217" x2="305" y2="350" stroke="#687586" stroke-width="3"/>
+<polygon points="305,350 320.018726402221,345.59116146187785 310.4841650108349,335.33971575534997" fill="#687586"/>
+<line x1="512" y1="217" x2="655" y2="350" stroke="#687586" stroke-width="3"/>
+<polygon points="655,350 649.5158349891652,335.33971575534997 639.981273597779,345.59116146187785" fill="#687586"/>
+<text x="480" y="115" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="400">P(H=1) = 0.2</text>
+<text x="480" y="475" font-family="Arial, sans-serif" font-size="27" fill="#243547" text-anchor="middle" font-weight="400">P(A=1,B=1) = 0.17</text>
+<text x="480" y="540" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="700">P(H=1 | A=B=1) ≈ 0.9529</text>
+</svg>

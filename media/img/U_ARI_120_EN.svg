@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Observation-driven replanning with a budget</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Observation-driven replanning with a budget</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="30" y="210" width="195" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="127.5" y="255.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Start</text>
+<text x="127" y="345" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">Budget = 3</text>
+<line x1="225" y1="247" x2="265" y2="247" stroke="#687586" stroke-width="3"/>
+<polygon points="265,247 251.0,240.0 251.0,254.0" fill="#687586"/>
+<rect x="265" y="210" width="195" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="362.5" y="255.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Expired</text>
+<text x="362" y="345" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">Budget = 2</text>
+<line x1="460" y1="247" x2="500" y2="247" stroke="#687586" stroke-width="3"/>
+<polygon points="500,247 486.0,240.0 486.0,254.0" fill="#687586"/>
+<rect x="500" y="210" width="195" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="597.5" y="255.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">Incomplete</text>
+<text x="597" y="345" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">Budget = 1</text>
+<line x1="695" y1="247" x2="735" y2="247" stroke="#687586" stroke-width="3"/>
+<polygon points="735,247 721.0,240.0 721.0,254.0" fill="#687586"/>
+<rect x="735" y="210" width="195" height="75" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="832.5" y="255.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">Complete</text>
+<text x="832" y="345" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="400">Budget = 0</text>
+<text x="480" y="130" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="400">Confirmed observations</text>
+<text x="480" y="480" font-family="Arial, sans-serif" font-size="28" fill="#257453" text-anchor="middle" font-weight="700">Goal check → answer</text>
+</svg>

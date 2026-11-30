@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Factor computation and normalisation</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Factor computation and normalisation</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="180" y="140" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">P(F)</text>
+<text x="480" y="140" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">P(A=1|F)</text>
+<text x="780" y="140" font-family="Arial, sans-serif" font-size="24" fill="#243547" text-anchor="middle" font-weight="700">P(B=1|F)</text>
+<rect x="60" y="165" width="240" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="180.0" y="210.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(0.1, 0.9)</text>
+<line x1="180" y1="240" x2="480" y2="315" stroke="#687586" stroke-width="3"/>
+<polygon points="480,315 468.11575437321966,304.81350374847403 464.720255622711,318.3954987505087" fill="#687586"/>
+<rect x="360" y="165" width="240" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="210.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(0.8, 0.2)</text>
+<line x1="480" y1="240" x2="480" y2="315" stroke="#687586" stroke-width="3"/>
+<polygon points="480,315 487.0,301.0 473.0,301.0" fill="#687586"/>
+<rect x="660" y="165" width="240" height="75" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="780.0" y="210.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(0.7, 0.1)</text>
+<line x1="780" y1="240" x2="480" y2="315" stroke="#687586" stroke-width="3"/>
+<polygon points="480,315 495.279744377289,318.3954987505087 491.88424562678034,304.81350374847403" fill="#687586"/>
+<rect x="300" y="315" width="360" height="80" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="363.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(0.056, 0.018)</text>
+<line x1="480" y1="395" x2="480" y2="455" stroke="#257453" stroke-width="3"/>
+<polygon points="480,455 487.0,441.0 473.0,441.0" fill="#257453"/>
+<text x="620" y="435" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="400">÷ 0.074</text>
+<rect x="300" y="455" width="360" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="503.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">(28/37, 9/37)</text>
+</svg>

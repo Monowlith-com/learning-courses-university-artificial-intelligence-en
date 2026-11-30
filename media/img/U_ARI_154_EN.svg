@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Paired performance differences across five runs</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Paired performance differences across five runs</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="125" y1="430" x2="822.0" y2="430" stroke="#687586" stroke-width="3"/>
+<line x1="535" y1="140" x2="535" y2="440" stroke="#b24c39" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="75" y="162" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<circle cx="289" cy="155" r="9" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="289" y="163" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<text x="75" y="210" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">2</text>
+<circle cx="617" cy="203" r="9" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="617" y="211" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<text x="75" y="258" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">3</text>
+<circle cx="453" cy="251" r="9" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="453" y="259" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<text x="75" y="306" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">4</text>
+<circle cx="781" cy="299" r="9" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="781" y="307" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<text x="75" y="354" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">5</text>
+<circle cx="125" cy="347" r="9" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="125" y="355" font-family="Arial, sans-serif" font-size="23" fill="#23629b" text-anchor="middle" font-weight="700"></text>
+<text x="125" y="462" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">0</text>
+<text x="207" y="462" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<text x="289" y="462" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">2</text>
+<text x="371" y="462" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">3</text>
+<text x="453" y="462" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">4</text>
+<text x="535" y="462" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">5</text>
+<text x="617" y="462" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">6</text>
+<text x="699" y="462" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">7</text>
+<text x="781" y="462" font-family="Arial, sans-serif" font-size="20" fill="#243547" text-anchor="middle" font-weight="400">8</text>
+<line x1="130.74" y1="500" x2="775.26" y2="500" stroke="#257453" stroke-width="5"/>
+<circle cx="453" cy="500" r="10" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="453" y="508" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700"></text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="25" fill="#243547" text-anchor="middle" font-weight="700">95% CI: [0.07, 7.93] pp</text>
+<text x="545" y="130" font-family="Arial, sans-serif" font-size="22" fill="#b24c39" text-anchor="start" font-weight="400">Target = 5</text>
+</svg>

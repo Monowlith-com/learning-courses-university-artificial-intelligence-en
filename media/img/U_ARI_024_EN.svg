@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>DPLL with unit clauses</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">DPLL with unit clauses</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="65" y="120" width="600" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="365.0" y="163.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(A ∨ B) ∧ (¬A ∨ C) ∧ (¬C)</text>
+<text x="810" y="163" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="middle" font-weight="700">C = 0</text>
+<line x1="365" y1="190" x2="365" y2="232" stroke="#687586" stroke-width="3"/>
+<polygon points="365,232 372.0,218.0 358.0,218.0" fill="#687586"/>
+<rect x="65" y="232" width="600" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="365.0" y="275.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(A ∨ B) ∧ (¬A)</text>
+<text x="810" y="275" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="middle" font-weight="700">A = 0</text>
+<line x1="365" y1="302" x2="365" y2="344" stroke="#687586" stroke-width="3"/>
+<polygon points="365,344 372.0,330.0 358.0,330.0" fill="#687586"/>
+<rect x="65" y="344" width="600" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="365.0" y="387.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">(B)</text>
+<text x="810" y="387" font-family="Arial, sans-serif" font-size="21" fill="#243547" text-anchor="middle" font-weight="700">B = 1</text>
+<line x1="365" y1="414" x2="365" y2="456" stroke="#687586" stroke-width="3"/>
+<polygon points="365,456 372.0,442.0 358.0,442.0" fill="#687586"/>
+<rect x="65" y="456" width="600" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="365.0" y="499.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">∅</text>
+<text x="810" y="499" font-family="Arial, sans-serif" font-size="21" fill="#257453" text-anchor="middle" font-weight="700">(A,B,C)=(0,1,0)</text>
+<text x="480" y="575" font-family="Arial, sans-serif" font-size="27" fill="#257453" text-anchor="middle" font-weight="700">SAT</text>
+</svg>

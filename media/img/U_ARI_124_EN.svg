@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Expected return and gradient of a binary policy</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Expected return and gradient of a binary policy</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="100" y1="490" x2="820" y2="490" stroke="#d4dbe3" stroke-width="1"/>
+<text x="75" y="498" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">0</text>
+<line x1="100" y1="405" x2="820" y2="405" stroke="#d4dbe3" stroke-width="1"/>
+<text x="75" y="413" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">1</text>
+<line x1="100" y1="320" x2="820" y2="320" stroke="#d4dbe3" stroke-width="1"/>
+<text x="75" y="328" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">2</text>
+<line x1="100" y1="235" x2="820" y2="235" stroke="#d4dbe3" stroke-width="1"/>
+<text x="75" y="243" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">3</text>
+<line x1="100" y1="150" x2="820" y2="150" stroke="#d4dbe3" stroke-width="1"/>
+<text x="75" y="158" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">4</text>
+<text x="100" y="525" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">0.00</text>
+<text x="280" y="525" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">0.25</text>
+<text x="460" y="525" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">0.50</text>
+<text x="640" y="525" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">0.75</text>
+<text x="820" y="525" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">1.00</text>
+<line x1="100" y1="490" x2="820" y2="150" stroke="#23629b" stroke-width="4"/>
+<line x1="460" y1="490" x2="460" y2="320" stroke="#687586" stroke-width="2" stroke-dasharray="8 6"/>
+<circle cx="460" cy="320" r="25" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="460" y="328" font-family="Arial, sans-serif" font-size="23" fill="#257453" text-anchor="middle" font-weight="700">2</text>
+<text x="480" y="105" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">J = 4p</text>
+<text x="460" y="575" font-family="Arial, sans-serif" font-size="26" fill="#243547" text-anchor="middle" font-weight="700">p = 0.5 → ∂J/∂θ = 1</text>
+</svg>

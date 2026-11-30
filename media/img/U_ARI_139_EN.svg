@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Task allocation with deadline and acknowledgment</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Task allocation with deadline and acknowledgment</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<rect x="320" y="110" width="320" height="70" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="480.0" y="153.0" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">T: t ≤ 5</text>
+<rect x="55" y="285" width="240" height="80" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="175.0" y="333.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">A: 8, t=2</text>
+<line x1="480" y1="180" x2="175" y2="285" stroke="#687586" stroke-width="3"/>
+<polygon points="175,285 190.5161167779006,287.06158194951126 185.9589356263494,273.8240557473863" fill="#687586"/>
+<rect x="360" y="285" width="240" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="333.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B: 6, t=4</text>
+<line x1="480" y1="180" x2="480" y2="285" stroke="#687586" stroke-width="3"/>
+<polygon points="480,285 487.0,271.0 473.0,271.0" fill="#687586"/>
+<rect x="665" y="285" width="240" height="80" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="785.0" y="333.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">C: 4, t=6</text>
+<line x1="480" y1="180" x2="785" y2="285" stroke="#687586" stroke-width="3"/>
+<polygon points="785,285 774.0410643736507,273.8240557473863 769.4838832220994,287.06158194951126" fill="#687586"/>
+<line x1="480" y1="365" x2="480" y2="445" stroke="#257453" stroke-width="3"/>
+<polygon points="480,445 487.0,431.0 473.0,431.0" fill="#257453"/>
+<rect x="310" y="445" width="340" height="80" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="493.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">B: Award #1</text>
+</svg>

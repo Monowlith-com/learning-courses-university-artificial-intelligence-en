@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Discounted game value with two actions</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Discounted game value with two actions</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<text x="300" y="145" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">B: 1</text>
+<text x="110" y="220" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">A: 1</text>
+<rect x="205" y="180" width="190" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="300.0" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">2</text>
+<rect x="425" y="180" width="190" height="70" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="520.0" y="223.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">-1</text>
+<text x="520" y="145" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">B: 2</text>
+<text x="110" y="305" font-family="Arial, sans-serif" font-size="23" fill="#243547" text-anchor="middle" font-weight="400">A: 2</text>
+<rect x="205" y="265" width="190" height="70" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="300.0" y="308.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">-1</text>
+<rect x="425" y="265" width="190" height="70" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="520.0" y="308.0" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">2</text>
+<text x="480" y="410" font-family="Arial, sans-serif" font-size="28" fill="#243547" text-anchor="middle" font-weight="400">p = q = (0.5, 0.5)</text>
+<text x="480" y="470" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="400">V = 0.5 + 0.8 V</text>
+<text x="480" y="530" font-family="Arial, sans-serif" font-size="36" fill="#257453" text-anchor="middle" font-weight="700">V = 2.5</text>
+</svg>

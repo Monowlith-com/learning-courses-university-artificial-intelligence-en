@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img">
+<title>Pruning an irrelevant subtree</title>
+<rect width="960" height="600" fill="white"/>
+<text x="480" y="55" font-family="Arial, sans-serif" font-size="30" fill="#243547" text-anchor="middle" font-weight="700">Pruning an irrelevant subtree</text>
+<line x1="45" y1="78" x2="915" y2="78" stroke="#c7cdd4" stroke-width="2"/>
+<line x1="480" y1="170" x2="250" y2="260" stroke="#687586" stroke-width="3"/>
+<line x1="480" y1="170" x2="710" y2="260" stroke="#687586" stroke-width="3"/>
+<line x1="250" y1="302" x2="130" y2="420" stroke="#687586" stroke-width="2"/>
+<line x1="250" y1="302" x2="370" y2="420" stroke="#687586" stroke-width="2"/>
+<line x1="710" y1="302" x2="590" y2="420" stroke="#687586" stroke-width="2"/>
+<line x1="710" y1="302" x2="830" y2="420" stroke="#687586" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="405" y="105" width="150" height="65" rx="8" fill="white" stroke="#257453" stroke-width="3"/>
+<text x="480.0" y="145.5" font-family="Arial, sans-serif" font-size="24" fill="#257453" text-anchor="middle" font-weight="700">MAX = 3</text>
+<rect x="175" y="240" width="150" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="250.0" y="280.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">MIN = 3</text>
+<rect x="635" y="240" width="150" height="65" rx="8" fill="white" stroke="#23629b" stroke-width="3"/>
+<text x="710.0" y="280.5" font-family="Arial, sans-serif" font-size="24" fill="#23629b" text-anchor="middle" font-weight="700">MIN ≤ 2</text>
+<rect x="82" y="420" width="96" height="70" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="130.0" y="463.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">3</text>
+<rect x="322" y="420" width="96" height="70" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="370.0" y="463.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">7</text>
+<rect x="542" y="420" width="96" height="70" rx="8" fill="white" stroke="#687586" stroke-width="3"/>
+<text x="590.0" y="463.0" font-family="Arial, sans-serif" font-size="24" fill="#687586" text-anchor="middle" font-weight="700">2</text>
+<rect x="782" y="420" width="96" height="70" rx="8" fill="white" stroke="#b24c39" stroke-width="3"/>
+<text x="830.0" y="463.0" font-family="Arial, sans-serif" font-size="24" fill="#b24c39" text-anchor="middle" font-weight="700">×</text>
+<text x="365" y="205" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">A</text>
+<text x="595" y="205" font-family="Arial, sans-serif" font-size="22" fill="#243547" text-anchor="middle" font-weight="400">B</text>
+<text x="710" y="340" font-family="Arial, sans-serif" font-size="22" fill="#b24c39" text-anchor="middle" font-weight="700">β = 2 ≤ α = 3</text>
+<text x="480" y="550" font-family="Arial, sans-serif" font-size="27" fill="#257453" text-anchor="middle" font-weight="700">3 instead of 4 leaves</text>
+</svg>
